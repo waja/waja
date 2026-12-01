@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (2 days ago)
-- [waja/docker-php85-fpm](https://github.com/waja/docker-php85-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.5-fpm-alpine (6 days ago)
-- [waja/docker-mojolicious](https://github.com/waja/docker-mojolicious) - Docker image for mojolicious (6 days ago)
-- [waja/docker-php84-fpm](https://github.com/waja/docker-php84-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.4-fpm-alpine (6 days ago)
-- [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) - Docker image for calcardbackup: https://codeberg.org/BernieO/calcardbackup (6 days ago)
+- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (3 days ago)
+- [waja/docker-php85-fpm](https://github.com/waja/docker-php85-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.5-fpm-alpine (1 week ago)
+- [waja/docker-mojolicious](https://github.com/waja/docker-mojolicious) - Docker image for mojolicious (1 week ago)
+- [waja/docker-php84-fpm](https://github.com/waja/docker-php84-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.4-fpm-alpine (1 week ago)
+- [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) - Docker image for calcardbackup: https://codeberg.org/BernieO/calcardbackup (1 week ago)
 
 ### 🌱 My latest projects
 
@@ -28,18 +28,18 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 ### 🔭 Latest releases I've contributed to
 
 - [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) ([0.1.0](https://github.com/waja/ansible-openwrt/releases/tag/0.1.0), 1 month ago) - Openwrt Ansible
-- [waja/monitoring-plugins-cyconet](https://github.com/waja/monitoring-plugins-cyconet) ([debian/26.20260902](https://github.com/waja/monitoring-plugins-cyconet/releases/tag/debian/26.20260902), 2 months ago) - Monitoring plugins compatible to Nagios/Icinga/Naemon
+- [waja/monitoring-plugins-cyconet](https://github.com/waja/monitoring-plugins-cyconet) ([debian/26.20260902](https://github.com/waja/monitoring-plugins-cyconet/releases/tag/debian/26.20260902), 3 months ago) - Monitoring plugins compatible to Nagios/Icinga/Naemon
 - [monitoring-plugins/monitoring-plugins](https://github.com/monitoring-plugins/monitoring-plugins) ([v3.0.3](https://github.com/monitoring-plugins/monitoring-plugins/releases/tag/v3.0.3), 3 months ago) - A suite of Monitoring Plugins (formerly known as nagios-plugins)
 - [waja/backuppc-helper](https://github.com/waja/backuppc-helper) ([debian/0.2.0](https://github.com/waja/backuppc-helper/releases/tag/debian/0.2.0), 4 months ago) - helper scripts used by backuppc to create LVM snapshots
 - [waja/froxlor-auto-migration](https://github.com/waja/froxlor-auto-migration) ([debian/0.3](https://github.com/waja/froxlor-auto-migration/releases/tag/debian/0.3), 1 year ago) - Package with helper script running db migrations after Froxlor update
 
 ### 🔨 My recent Pull Requests
 
-- [fix(router_network): reject cyclic VLAN parents and mappings](https://github.com/waja/ansible-openwrt/pull/211) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (3 days ago)
-- [feat(router_network): define wired topology schema](https://github.com/waja/ansible-openwrt/pull/210) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (4 days ago)
-- [perf(router_firewall): reuse UCI snapshot for named section lookup](https://github.com/waja/ansible-openwrt/pull/209) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (4 days ago)
-- [Replace Redis cache with Valkey](https://github.com/waja/nextcloud-docker-multiinstance/pull/17) on [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) (6 days ago)
-- [docs(discovery): define metadata-only secret observations](https://github.com/waja/ansible-openwrt/pull/203) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 week ago)
+- [perf(router_firewall): reuse UCI snapshot for section lookup](https://github.com/waja/ansible-openwrt/pull/214) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
+- [feat(router_network): configure interface names by MAC](https://github.com/waja/ansible-openwrt/pull/213) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
+- [fix(router_network): reject cyclic VLAN parents and mappings](https://github.com/waja/ansible-openwrt/pull/211) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (4 days ago)
+- [feat(router_network): define wired topology schema](https://github.com/waja/ansible-openwrt/pull/210) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (5 days ago)
+- [perf(router_firewall): reuse UCI snapshot for named section lookup](https://github.com/waja/ansible-openwrt/pull/209) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (5 days ago)
 
 ### 📓 Gists I wrote
 
