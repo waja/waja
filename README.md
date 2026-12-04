@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
-- [perf(router_firewall): reuse UCI snapshot for section lookup](https://github.com/waja/ansible-openwrt/pull/214) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (3 days ago)
-- [feat(router_network): configure interface names by MAC](https://github.com/waja/ansible-openwrt/pull/213) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (3 days ago)
-- [fix(router_network): reject cyclic VLAN parents and mappings](https://github.com/waja/ansible-openwrt/pull/211) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (6 days ago)
-- [feat(router_network): define wired topology schema](https://github.com/waja/ansible-openwrt/pull/210) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 week ago)
-- [perf(router_firewall): reuse UCI snapshot for named section lookup](https://github.com/waja/ansible-openwrt/pull/209) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 week ago)
+- [chore: default new deployments to Nextcloud 35](https://github.com/waja/nextcloud-docker-multiinstance/pull/20) on [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) (1 day ago)
+- [Add optional external storage mounts to router_storage](https://github.com/waja/ansible-openwrt/pull/217) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
+- [Refactor deployment script and systemd service handling](https://github.com/waja/nextcloud-docker-multiinstance/pull/19) on [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) (1 day ago)
+- [perf(router_firewall): reuse UCI snapshot for section lookup](https://github.com/waja/ansible-openwrt/pull/216) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
+- [perf(router_firewall): reuse UCI snapshot for section lookup](https://github.com/waja/ansible-openwrt/pull/214) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (4 days ago)
 
 ### 📓 Gists I wrote
 
@@ -54,7 +54,7 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 When I was younger, I tended to write some articles on my blog.
 
 
-- [Backing up Windows (the hard way)](https://log.cyconet.org/2021/01/04/backing-up-windows-the-hard-way/) (5 years ago)
+- [Backing up Windows (the hard way)](https://log.cyconet.org/2021/01/04/backing-up-windows-the-hard-way/) (6 years ago)
 - [Call for testing: monitoring-plugins 2.3 in experimental](https://log.cyconet.org/2020/12/22/call-for-testing-monitoring-plugins-2-3-in-experimental/) (6 years ago)
 - [Monitoring Plugins 2.3 released](https://log.cyconet.org/2020/12/13/monitoring-plugins-2-3-released/) (6 years ago)
 - [Covid-19 / SARS-CoV-2](https://log.cyconet.org/2020/03/20/covid-19_sars-cov-2/) (6 years ago)
