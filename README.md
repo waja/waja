@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [Add repeat_key to apt CheckCommand --include and --exclude](https://github.com/Icinga/icinga2/pull/11201) on [Icinga/icinga2](https://github.com/Icinga/icinga2) (today)
 - [chore: default new deployments to Nextcloud 35](https://github.com/waja/nextcloud-docker-multiinstance/pull/20) on [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) (3 days ago)
 - [Add optional external storage mounts to router_storage](https://github.com/waja/ansible-openwrt/pull/217) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (3 days ago)
 - [Refactor deployment script and systemd service handling](https://github.com/waja/nextcloud-docker-multiinstance/pull/19) on [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) (3 days ago)
 - [perf(router_firewall): reuse UCI snapshot for section lookup](https://github.com/waja/ansible-openwrt/pull/216) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (3 days ago)
-- [perf(router_firewall): reuse UCI snapshot for section lookup](https://github.com/waja/ansible-openwrt/pull/214) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (6 days ago)
 
 ### 📓 Gists I wrote
 
