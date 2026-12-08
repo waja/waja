@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
+- [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) - Netbox Docker image with additional plugins (today)
 - [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (today)
 - [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) - Nextcloud Docker multi instance skeleton (1 day ago)
-- [waja/docker-php85-fpm](https://github.com/waja/docker-php85-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.5-fpm-alpine (2 weeks ago)
+- [waja/docker-php84-fpm](https://github.com/waja/docker-php84-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.4-fpm-alpine (2 weeks ago)
 - [waja/docker-mojolicious](https://github.com/waja/docker-mojolicious) - Docker image for mojolicious (2 weeks ago)
-- [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) - Docker image for calcardbackup: https://codeberg.org/BernieO/calcardbackup (2 weeks ago)
 
 ### 🌱 My latest projects
 
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [ci: read blocked NetBox version from Dockerfile](https://github.com/tmtde/docker-netbox/pull/302) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (today)
 - [Follow up #219: document Tailscale packages and simplify Molecule check](https://github.com/waja/ansible-openwrt/pull/220) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
 - [fix(tailscale): install TUN kernel support](https://github.com/waja/ansible-openwrt/pull/219) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
 - [Add repeat_key to apt CheckCommand --include and --exclude](https://github.com/Icinga/icinga2/pull/11201) on [Icinga/icinga2](https://github.com/Icinga/icinga2) (2 days ago)
 - [chore: default new deployments to Nextcloud 35](https://github.com/waja/nextcloud-docker-multiinstance/pull/20) on [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) (5 days ago)
-- [Add optional external storage mounts to router_storage](https://github.com/waja/ansible-openwrt/pull/217) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (5 days ago)
 
 ### 📓 Gists I wrote
 
