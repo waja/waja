@@ -39,7 +39,6 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 - [chore: update Nextcloud to 33.0.12](https://github.com/hoellen/docker-nextcloud/pull/196) on [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) (today)
 - [chore: update Nextcloud to 34.0.7](https://github.com/hoellen/docker-nextcloud/pull/195) on [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) (today)
 - [chore: update Nextcloud to 35.0.4](https://github.com/hoellen/docker-nextcloud/pull/194) on [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) (today)
-- [build: update NetBox 4.7 base image to 4.7.7](https://github.com/tmtde/docker-netbox/pull/313) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (today)
 
 ### 📓 Gists I wrote
 
