@@ -10,9 +10,9 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 
 - [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) - Netbox Docker image with additional plugins (1 day ago)
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (1 day ago)
-- [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) - Nextcloud Docker multi instance skeleton (2 days ago)
-- [waja/docker-php84-fpm](https://github.com/waja/docker-php84-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.4-fpm-alpine (2 weeks ago)
+- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (2 days ago)
+- [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) - Nextcloud Docker multi instance skeleton (3 days ago)
+- [waja/docker-php85-fpm](https://github.com/waja/docker-php85-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.5-fpm-alpine (2 weeks ago)
 - [waja/docker-mojolicious](https://github.com/waja/docker-mojolicious) - Docker image for mojolicious (2 weeks ago)
 
 ### 🌱 My latest projects
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
-- [ci: read blocked NetBox version from Dockerfile](https://github.com/tmtde/docker-netbox/pull/302) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (1 day ago)
-- [Follow up #219: document Tailscale packages and simplify Molecule check](https://github.com/waja/ansible-openwrt/pull/220) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (2 days ago)
-- [fix(tailscale): install TUN kernel support](https://github.com/waja/ansible-openwrt/pull/219) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (2 days ago)
-- [Add repeat_key to apt CheckCommand --include and --exclude](https://github.com/Icinga/icinga2/pull/11201) on [Icinga/icinga2](https://github.com/Icinga/icinga2) (3 days ago)
-- [chore: default new deployments to Nextcloud 35](https://github.com/waja/nextcloud-docker-multiinstance/pull/20) on [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) (6 days ago)
+- [test: validate NetBox 4.7 plugin update batch](https://github.com/tmtde/docker-netbox/pull/307) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (1 day ago)
+- [docs: document NetBox 4.7 plugin upgrade notes](https://github.com/tmtde/docker-netbox/pull/305) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (1 day ago)
+- [Prepare NetBox 4.7.6 image tests](https://github.com/tmtde/docker-netbox/pull/304) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (1 day ago)
+- [ci: pin NetBox Docker test scripts for NetBox 4.6](https://github.com/tmtde/docker-netbox/pull/303) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (1 day ago)
+- [ci: read blocked NetBox version from Dockerfile](https://github.com/tmtde/docker-netbox/pull/302) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (2 days ago)
 
 ### 📓 Gists I wrote
 
