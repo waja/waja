@@ -173,7 +173,11 @@ the supported personal/global instruction path and project-level discovery rules
 
 ## Branching and Release Strategy
 
-Repositories should use a development branch and a release branch strategy:
+The following is a recommended default strategy, not a requirement
+for every repository. A repository may use a different model; its actual branch
+and release strategy must be documented in its local `AGENTS.md`.
+
+When this strategy is adopted:
 
 - The designated development branch (typically `development`) is the default
   branch and the integration target for ongoing development.
@@ -181,7 +185,9 @@ Repositories should use a development branch and a release branch strategy:
   release by version precedence. It must not contain unreleased development work.
 - A release may be merged into `master` or `main` only after it has actually been
   published, and only if its stable version is higher than the version currently
-  represented by that branch.
+  represented by that branch. Re-check the target branch's current stable
+  version immediately before merging; do not rely solely on an earlier comparison
+  if the target branch has advanced.
 - Releases from older maintenance lines must never be merged into `master` or
   `main`, even if they are published later.
 - Create maintenance branches for supported older release lines. With three-part
@@ -270,6 +276,11 @@ Repositories should use a development branch and a release branch strategy:
   privileged contexts.
 - Review new external actions, dependencies, container images, and downloaded
   scripts for provenance, version pinning, and security implications.
+- Treat the repository's designated local `AGENTS.md` as authoritative for
+  repository-specific project details and documented exceptions to global
+  workflow defaults. Local instructions must not override the user's request,
+  these security and data-protection requirements, or explicit approval
+  requirements.
 
 ## Operational Changes and Approval
 
@@ -327,6 +338,8 @@ work effectively in that repository, including as applicable:
 - Actual branch names, versioning scheme, release process, and exceptions.
 - Project-specific security requirements and operational constraints.
 
-Local instructions supplement these global guidelines. Where a local instruction
-explicitly defines a project-specific exception or overrides a global default,
-follow the local instruction for that repository.
+Local instructions define how these guidelines apply to the repository.
+They may override global defaults for project structure, tooling, branching,
+versioning, release procedures, and workflow. They must not conflict with the
+user's request or the security, data-protection, and explicit-approval
+requirements above.
