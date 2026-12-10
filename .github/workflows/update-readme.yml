@@ -2,12 +2,15 @@ name: Update generated README
 
 on:
   push:
+    branches:
+      - main
   schedule:
     - cron: "0 */1 * * *"
   workflow_dispatch:
 
 jobs:
   markscribe:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
