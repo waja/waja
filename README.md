@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [build: update NetBox 4.7 base image to 4.7.7](https://github.com/tmtde/docker-netbox/pull/313) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (today)
+- [ci: pin NetBox Docker test harness for NetBox 4.7](https://github.com/tmtde/docker-netbox/pull/312) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (today)
+- [ci: improve diagnostics for NetBox integration tests](https://github.com/tmtde/docker-netbox/pull/311) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (today)
 - [test: validate NetBox 4.7 plugin update batch](https://github.com/tmtde/docker-netbox/pull/307) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (1 day ago)
 - [docs: document NetBox 4.7 plugin upgrade notes](https://github.com/tmtde/docker-netbox/pull/305) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (1 day ago)
-- [Prepare NetBox 4.7.6 image tests](https://github.com/tmtde/docker-netbox/pull/304) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (1 day ago)
-- [ci: pin NetBox Docker test scripts for NetBox 4.6](https://github.com/tmtde/docker-netbox/pull/303) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (1 day ago)
-- [ci: read blocked NetBox version from Dockerfile](https://github.com/tmtde/docker-netbox/pull/302) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (2 days ago)
 
 ### 📓 Gists I wrote
 
