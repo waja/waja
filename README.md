@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
+- [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) - All-in-one Nextcloud Docker image. Alpine-based, rootless and simple. (today)
 - [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) - Netbox Docker image with additional plugins (1 day ago)
 - [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (2 days ago)
 - [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) - Nextcloud Docker multi instance skeleton (3 days ago)
-- [waja/docker-php85-fpm](https://github.com/waja/docker-php85-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.5-fpm-alpine (2 weeks ago)
-- [waja/docker-mojolicious](https://github.com/waja/docker-mojolicious) - Docker image for mojolicious (2 weeks ago)
+- [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) - Docker image for calcardbackup: https://codeberg.org/BernieO/calcardbackup (2 weeks ago)
 
 ### 🌱 My latest projects
 
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [Add NetBox Custom Objects plugin](https://github.com/tmtde/docker-netbox/pull/316) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (today)
+- [chore: update Nextcloud to 33.0.12](https://github.com/hoellen/docker-nextcloud/pull/196) on [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) (today)
+- [chore: update Nextcloud to 34.0.7](https://github.com/hoellen/docker-nextcloud/pull/195) on [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) (today)
+- [chore: update Nextcloud to 35.0.4](https://github.com/hoellen/docker-nextcloud/pull/194) on [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) (today)
 - [build: update NetBox 4.7 base image to 4.7.7](https://github.com/tmtde/docker-netbox/pull/313) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (today)
-- [ci: pin NetBox Docker test harness for NetBox 4.7](https://github.com/tmtde/docker-netbox/pull/312) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (today)
-- [ci: improve diagnostics for NetBox integration tests](https://github.com/tmtde/docker-netbox/pull/311) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (today)
-- [test: validate NetBox 4.7 plugin update batch](https://github.com/tmtde/docker-netbox/pull/307) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (1 day ago)
-- [docs: document NetBox 4.7 plugin upgrade notes](https://github.com/tmtde/docker-netbox/pull/305) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (1 day ago)
 
 ### 📓 Gists I wrote
 
