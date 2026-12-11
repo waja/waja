@@ -153,7 +153,7 @@ the supported personal/global instruction path and project-level discovery rules
 ## Git and Pull Request Workflow
 
 - Respect the repository's documented branch model and branch protection rules.
-- Do not claim that branch protection, rulesets, or repository settings enforce a policy unless the relevant GitHub configuration has been checked independently.
+- Before claiming that branch protection, rulesets, or repository settings currently enforce a policy, verify the relevant GitHub configuration immediately before making that claim. Do not rely on earlier checks or documented intentions.
 - Bring changes into repository target branches through pull requests. Do not
   commit or push changes directly to a target branch, whether it is protected,
   an integration branch, or a release branch. Use a dedicated working branch
