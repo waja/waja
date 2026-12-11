@@ -39,7 +39,6 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 - [docs: align AGENTS.md with central guidelines](https://github.com/waja/KochenMitKI/pull/57) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (1 day ago)
 - [docs: align AGENTS.md with shared guidelines](https://github.com/waja/vacation-manager/pull/11) on [waja/vacation-manager](https://github.com/waja/vacation-manager) (1 day ago)
 - [docs: align AGENTS.md with shared guidelines](https://github.com/waja/docker-calcardbackup/pull/275) on [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) (1 day ago)
-- [docs: align AGENTS.md with shared guidelines](https://github.com/waja/ansible-openwrt/pull/222) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
 
 ### 📓 Gists I wrote
 
