@@ -158,8 +158,11 @@ the supported personal/global instruction path and project-level discovery rules
   commit or push changes directly to a target branch, whether it is protected,
   an integration branch, or a release branch. Use a dedicated working branch
   and a pull request.
-- Open new pull requests as drafts by default.
-- Mark a pull request ready for review only after explicit user approval.
+- Create every new pull request as a Draft, including when implementation,
+  validation, and self-review are already complete.
+- Keep a pull request in Draft until the user explicitly approves marking it
+  ready for review. If further implementation work becomes necessary after it
+  has been marked ready, return it to Draft.
 - Keep commit history meaningful and understandable. Avoid unnecessary fixup,
   formatting-only, or review-churn commits; consolidate commits when appropriate
   and permitted by the repository workflow.
@@ -171,6 +174,11 @@ the supported personal/global instruction path and project-level discovery rules
 - Verify the current pull request head, required checks, and review status.
   Merge only when all required conditions are satisfied and the user has
   authorized the merge.
+- Before merging, ensure that all checks required by repository policy and all
+  applicable CI and validation workflows have succeeded. A workflow is
+  applicable when its documented trigger conditions are met; do not treat a
+  workflow that was not triggered because its conditions were not met as a
+  failed or required check.
 
 ## Branching and Release Strategy
 
@@ -285,6 +293,18 @@ When this strategy is adopted:
   workflow defaults. Local instructions must not override the user's request,
   these security and data-protection requirements, or explicit approval
   requirements.
+
+### GitHub Actions Permissions and Credentials
+
+- Declare `GITHUB_TOKEN` permissions explicitly and grant only the minimum
+  permissions required for the workflow's purpose.
+- Prefer job-level `permissions` so jobs that do not need privileges for
+  publishing, deployment, or reporting do not inherit them.
+- Do not pass `GITHUB_TOKEN` to third-party actions unless their documented
+  functionality requires it. When a token is necessary, expose it only to the
+  relevant step or job and keep its permissions to the minimum required.
+- Document repository-specific exceptions, including why a workflow or
+  third-party action needs elevated permissions, in the local `AGENTS.md`.
 
 ## Operational Changes and Approval
 
