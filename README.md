@@ -9,10 +9,10 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
-- [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) - All-in-one Nextcloud Docker image. Alpine-based, rootless and simple. (today)
-- [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) - Netbox Docker image with additional plugins (1 day ago)
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (2 days ago)
-- [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) - Nextcloud Docker multi instance skeleton (3 days ago)
+- [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) - All-in-one Nextcloud Docker image. Alpine-based, rootless and simple. (1 day ago)
+- [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) - Netbox Docker image with additional plugins (2 days ago)
+- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (3 days ago)
+- [waja/nextcloud-docker-multiinstance](https://github.com/waja/nextcloud-docker-multiinstance) - Nextcloud Docker multi instance skeleton (4 days ago)
 - [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) - Docker image for calcardbackup: https://codeberg.org/BernieO/calcardbackup (2 weeks ago)
 
 ### 🌱 My latest projects
@@ -35,10 +35,10 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
-- [Add NetBox Custom Objects plugin](https://github.com/tmtde/docker-netbox/pull/316) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (today)
-- [chore: update Nextcloud to 33.0.12](https://github.com/hoellen/docker-nextcloud/pull/196) on [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) (today)
-- [chore: update Nextcloud to 34.0.7](https://github.com/hoellen/docker-nextcloud/pull/195) on [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) (today)
-- [chore: update Nextcloud to 35.0.4](https://github.com/hoellen/docker-nextcloud/pull/194) on [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) (today)
+- [docs: align AGENTS.md with central guidelines](https://github.com/waja/KochenMitKI/pull/57) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (1 day ago)
+- [docs: align AGENTS.md with shared guidelines](https://github.com/waja/vacation-manager/pull/11) on [waja/vacation-manager](https://github.com/waja/vacation-manager) (1 day ago)
+- [docs: align AGENTS.md with shared guidelines](https://github.com/waja/docker-calcardbackup/pull/275) on [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) (1 day ago)
+- [docs: align AGENTS.md with shared guidelines](https://github.com/waja/ansible-openwrt/pull/222) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
 
 ### 📓 Gists I wrote
 
