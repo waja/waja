@@ -174,11 +174,13 @@ the supported personal/global instruction path and project-level discovery rules
 - Verify the current pull request head, required checks, and review status.
   Merge only when all required conditions are satisfied and the user has
   authorized the merge.
-- Before merging, ensure that all checks required by repository policy and all
-  applicable CI and validation workflows have succeeded. A workflow is
-  applicable when its documented trigger conditions are met; do not treat a
-  workflow that was not triggered because its conditions were not met as a
-  failed or required check.
+- Before merging, satisfy every check explicitly required by repository
+  policy, as well as all applicable CI and validation workflows. A workflow
+  whose documented trigger conditions were not met is not itself a required
+  run or a failure; however, this does not waive any separate check that
+  repository policy explicitly requires. When such a required check cannot run
+  under the current conditions, use the policy's documented alternative
+  verification or do not merge until the requirement is satisfied.
 
 ## Branching and Release Strategy
 
@@ -300,9 +302,16 @@ When this strategy is adopted:
   permissions required for the workflow's purpose.
 - Prefer job-level `permissions` so jobs that do not need privileges for
   publishing, deployment, or reporting do not inherit them.
+- Treat every action in a job with `GITHUB_TOKEN` permissions as able to
+  access that token through the `github.token` context, even when the token is
+  not explicitly passed as an action input.
+- Do not place third-party actions that must not have token access in a job
+  with token permissions. Isolate them in jobs with no token permissions;
+  keep privileged publishing, deployment, or reporting jobs separate and
+  narrowly scoped.
 - Do not pass `GITHUB_TOKEN` to third-party actions unless their documented
-  functionality requires it. When a token is necessary, expose it only to the
-  relevant step or job and keep its permissions to the minimum required.
+  functionality requires it. Explicitly passing the token is not the only way
+  an action in a permissioned job can access it.
 - Document repository-specific exceptions, including why a workflow or
   third-party action needs elevated permissions, in the local `AGENTS.md`.
 
