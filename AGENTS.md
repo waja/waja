@@ -166,6 +166,9 @@ the supported personal/global instruction path and project-level discovery rules
 - Keep commit history meaningful and understandable. Avoid unnecessary fixup,
   formatting-only, or review-churn commits; consolidate commits when appropriate
   and permitted by the repository workflow.
+- After a pull request has been merged, delete its short-lived head branch. Do not
+  delete long-lived branches (such as development or maintenance branches) or a
+  branch that is still needed by other open work.
 - Before merging, inspect the pull request's mergeability and complete commit
   history, including commit order, messages, and scope. Choose the merge method
   deliberately; consolidate commits only when safe and appropriate. Do not rebase
