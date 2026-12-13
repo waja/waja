@@ -79,10 +79,23 @@ for supported files and precedence details.
 
 ### Repository-Level Instructions
 
-Each repository should keep its own `AGENTS.md` for project-specific guidance.
-It should link to this central file and state that the global guidelines apply,
-while documenting only the project's architecture, tooling, commands, CI,
-branching/release details, security constraints, and explicit exceptions.
+Each repository must keep its own `AGENTS.md` for project-specific guidance.
+It must link to this central file, state that the global guidelines apply, and
+explicitly instruct coding agents to retrieve and read the current central
+`AGENTS.md` before making repository changes. A link alone is not sufficient
+because it does not cause the file to be loaded.
+
+Use consistent wording in local files, for example:
+
+```markdown
+Before making changes, retrieve and read the current shared
+[waja/waja/AGENTS.md](https://github.com/waja/waja/blob/main/AGENTS.md).
+The link alone does not load its instructions.
+```
+
+Local files should otherwise document only the project's architecture, tooling,
+commands, CI, branching/release details, security constraints, and explicit
+exceptions.
 
 Do not assume that a remote GitHub link is automatically loaded by an agent.
 When using another coding agent or editor, check its official documentation for
