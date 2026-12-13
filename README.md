@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
-- [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) - Docker image for calcardbackup: https://codeberg.org/BernieO/calcardbackup (today)
-- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (today)
-- [waja/vacation-manager](https://github.com/waja/vacation-manager) -  (today)
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (today)
-- [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) -  (1 day ago)
+- [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) - Docker image for calcardbackup: https://codeberg.org/BernieO/calcardbackup (1 day ago)
+- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (1 day ago)
+- [waja/vacation-manager](https://github.com/waja/vacation-manager) -  (1 day ago)
+- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (1 day ago)
+- [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) -  (2 days ago)
 
 ### 🌱 My latest projects
 
@@ -35,10 +35,10 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
-- [ci: add reproducible Alpine SSH test environment](https://github.com/waja/ssh-pqc-audit/pull/10) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (1 day ago)
-- [ci: add reproducible Alpine SSH test environment](https://github.com/waja/ssh-pqc-audit/pull/9) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (1 day ago)
-- [docs: evaluate existing SSH PQC tooling](https://github.com/waja/ssh-pqc-audit/pull/7) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (1 day ago)
-- [chore: establish project foundation](https://github.com/waja/ssh-pqc-audit/pull/5) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (1 day ago)
+- [ci: add reproducible Alpine SSH test environment](https://github.com/waja/ssh-pqc-audit/pull/10) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (2 days ago)
+- [ci: add reproducible Alpine SSH test environment](https://github.com/waja/ssh-pqc-audit/pull/9) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (2 days ago)
+- [docs: evaluate existing SSH PQC tooling](https://github.com/waja/ssh-pqc-audit/pull/7) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (2 days ago)
+- [chore: establish project foundation](https://github.com/waja/ssh-pqc-audit/pull/5) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (2 days ago)
 
 ### 📓 Gists I wrote
 
