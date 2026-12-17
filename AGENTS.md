@@ -141,11 +141,10 @@ the supported personal/global instruction path and project-level discovery rules
 - Use issues to coordinate substantial or multi-step work. When several related
   issues or pull requests depend on one another, document their purpose, order,
   and dependencies clearly. Keep independent work independent.
-- When work is split into dependent child issues, implement them sequentially:
-  complete and review one child issue before starting the next, unless a clear
-  technical dependency or efficiency reason justifies combining or parallelizing
-  the work. Prefer one focused pull request per child issue; explain any
-  deliberate deviation.
+- When work is split into dependent child issues, implement one child issue at
+  a time and complete and review it before starting the next, unless a clear
+  technical reason requires combining changes. Prefer one focused pull request
+  per child issue; explain any deliberate deviation.
 - Use GitHub's native sub-issue relationships when available. Keep a parent
   issue's linked work-item list accurate as a fallback when native sub-issues
   are unavailable.
