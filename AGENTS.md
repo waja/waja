@@ -141,6 +141,14 @@ the supported personal/global instruction path and project-level discovery rules
 - Use issues to coordinate substantial or multi-step work. When several related
   issues or pull requests depend on one another, document their purpose, order,
   and dependencies clearly. Keep independent work independent.
+- When work is split into dependent child issues, implement them sequentially:
+  complete and review one child issue before starting the next, unless a clear
+  technical dependency or efficiency reason justifies combining or parallelizing
+  the work. Prefer one focused pull request per child issue; explain any
+  deliberate deviation.
+- Use GitHub's native sub-issue relationships when available. Keep a parent
+  issue's linked work-item list accurate as a fallback when native sub-issues
+  are unavailable.
 - Avoid heavyweight planning structures for straightforward changes.
 - Do not combine independent changes merely because they touch the same repository.
 - Keep changes reviewable and avoid parallel pull requests that modify the same
@@ -171,6 +179,11 @@ the supported personal/global instruction path and project-level discovery rules
   commit or push changes directly to a target branch, whether it is protected,
   an integration branch, or a release branch. Use a dedicated working branch
   and a pull request.
+- Before every push to a pull-request branch, inspect the complete diff and
+  commit list against the PR base. Do not push known-broken, incomplete, or
+  purely exploratory intermediate states merely to preserve progress. If a
+  mistake has already been pushed, correct and verify the complete change
+  before pushing again.
 - Create every new pull request as a Draft, including when implementation,
   validation, and self-review are already complete.
 - Keep a pull request in Draft until the user explicitly approves marking it
