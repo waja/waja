@@ -35,10 +35,10 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [feat(storage): restart from known-good external mounts baseline](https://github.com/waja/ansible-openwrt/pull/225) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
 - [docs: require loading shared agent guidelines](https://github.com/waja/KochenMitKI/pull/61) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
 - [docs: require loading shared agent guidelines](https://github.com/waja/docker-calcardbackup/pull/277) on [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) (today)
 - [fix: hardened_malloc tag verification by using GrapheneOS allowed_sig…](https://github.com/hoellen/docker-nextcloud/pull/199) on [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) (today)
-- [ci: add reproducible Alpine SSH test environment](https://github.com/waja/ssh-pqc-audit/pull/10) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (6 days ago)
 
 ### 📓 Gists I wrote
 
