@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
+- [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) - All-in-one Nextcloud Docker image. Alpine-based, rootless and simple. (today)
 - [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (2 days ago)
-- [waja/vacation-manager](https://github.com/waja/vacation-manager) -  (5 days ago)
 - [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (5 days ago)
+- [waja/vacation-manager](https://github.com/waja/vacation-manager) -  (5 days ago)
 - [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) - Docker image for calcardbackup: https://codeberg.org/BernieO/calcardbackup (5 days ago)
-- [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) -  (6 days ago)
 
 ### 🌱 My latest projects
 
@@ -35,10 +35,10 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [fix: hardened_malloc tag verification by using GrapheneOS allowed_sig…](https://github.com/hoellen/docker-nextcloud/pull/199) on [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) (today)
 - [ci: add reproducible Alpine SSH test environment](https://github.com/waja/ssh-pqc-audit/pull/10) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (6 days ago)
 - [ci: add reproducible Alpine SSH test environment](https://github.com/waja/ssh-pqc-audit/pull/9) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (6 days ago)
 - [docs: evaluate existing SSH PQC tooling](https://github.com/waja/ssh-pqc-audit/pull/7) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (6 days ago)
-- [chore: establish project foundation](https://github.com/waja/ssh-pqc-audit/pull/5) on [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) (6 days ago)
 
 ### 📓 Gists I wrote
 
