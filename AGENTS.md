@@ -88,9 +88,10 @@ because it does not cause the file to be loaded.
 Use consistent wording in local files, for example:
 
 ```markdown
-Before making changes, retrieve and read the current shared
-[waja/waja/AGENTS.md](https://github.com/waja/waja/blob/main/AGENTS.md).
-The link alone does not load its instructions.
+The global guidelines in
+[waja/waja/AGENTS.md](https://github.com/waja/waja/blob/main/AGENTS.md)
+apply to this repository. Before making changes, retrieve and read the
+current central `AGENTS.md`; the link alone does not load its instructions.
 ```
 
 Local files should otherwise document only the project's architecture, tooling,
