@@ -79,10 +79,24 @@ for supported files and precedence details.
 
 ### Repository-Level Instructions
 
-Each repository should keep its own `AGENTS.md` for project-specific guidance.
-It should link to this central file and state that the global guidelines apply,
-while documenting only the project's architecture, tooling, commands, CI,
-branching/release details, security constraints, and explicit exceptions.
+Each repository must keep its own `AGENTS.md` for project-specific guidance.
+It must link to this central file, state that the global guidelines apply, and
+explicitly instruct coding agents to retrieve and read the current central
+`AGENTS.md` before making repository changes. A link alone is not sufficient
+because it does not cause the file to be loaded.
+
+Use consistent wording in local files, for example:
+
+```markdown
+The global guidelines in
+[waja/waja/AGENTS.md](https://github.com/waja/waja/blob/main/AGENTS.md)
+apply to this repository. Before making changes, retrieve and read the
+current central `AGENTS.md`; the link alone does not load its instructions.
+```
+
+Local files should otherwise document only the project's architecture, tooling,
+commands, CI, branching/release details, security constraints, and explicit
+exceptions.
 
 Do not assume that a remote GitHub link is automatically loaded by an agent.
 When using another coding agent or editor, check its official documentation for
@@ -128,6 +142,13 @@ the supported personal/global instruction path and project-level discovery rules
 - Use issues to coordinate substantial or multi-step work. When several related
   issues or pull requests depend on one another, document their purpose, order,
   and dependencies clearly. Keep independent work independent.
+- When work is split into dependent child issues, implement one child issue at
+  a time and complete and review it before starting the next, unless a clear
+  technical reason requires combining changes. Prefer one focused pull request
+  per child issue; explain any deliberate deviation.
+- Use GitHub's native sub-issue relationships when available. Keep a parent
+  issue's linked work-item list accurate as a fallback when native sub-issues
+  are unavailable.
 - Avoid heavyweight planning structures for straightforward changes.
 - Do not combine independent changes merely because they touch the same repository.
 - Keep changes reviewable and avoid parallel pull requests that modify the same
@@ -158,6 +179,11 @@ the supported personal/global instruction path and project-level discovery rules
   commit or push changes directly to a target branch, whether it is protected,
   an integration branch, or a release branch. Use a dedicated working branch
   and a pull request.
+- Before every push to a pull-request branch, inspect the complete diff and
+  commit list against the PR base. Do not push known-broken, incomplete, or
+  purely exploratory intermediate states merely to preserve progress. If a
+  mistake has already been pushed, correct and verify the complete change
+  before pushing again.
 - Create every new pull request as a Draft, including when implementation,
   validation, and self-review are already complete.
 - Keep a pull request in Draft until the user explicitly approves marking it
