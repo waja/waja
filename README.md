@@ -35,6 +35,7 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [Add NetBox LibreNMS plugin](https://github.com/tmtde/docker-netbox/pull/318) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (today)
 - [feat(storage): restart from known-good external mounts baseline](https://github.com/waja/ansible-openwrt/pull/225) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (2 days ago)
 - [docs: require loading shared agent guidelines](https://github.com/waja/KochenMitKI/pull/61) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (2 days ago)
 - [docs: require loading shared agent guidelines](https://github.com/waja/docker-calcardbackup/pull/277) on [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) (2 days ago)
