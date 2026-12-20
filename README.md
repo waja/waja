@@ -12,8 +12,8 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 - [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (today)
 - [waja/docker-mojolicious](https://github.com/waja/docker-mojolicious) - Docker image for mojolicious (1 day ago)
 - [waja/docker-garbd](https://github.com/waja/docker-garbd) - Docker image for garbd (1 day ago)
-- [waja/docker-speedtest](https://github.com/waja/docker-speedtest) - Docker image for speedtest-cli: https://github.com/sivel/speedtest-cli (2 days ago)
 - [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) - Docker image for calcardbackup: https://codeberg.org/BernieO/calcardbackup (2 days ago)
+- [waja/docker-speedtest](https://github.com/waja/docker-speedtest) - Docker image for speedtest-cli: https://github.com/sivel/speedtest-cli (2 days ago)
 
 ### 🌱 My latest projects
 
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
-- [Document project status and requirements, fix misleading hints](https://github.com/waja/gitmops/pull/26) on [waja/gitmops](https://github.com/waja/gitmops) (today)
-- [Add SECURITY.md and document the trust model](https://github.com/waja/gitmops/pull/25) on [waja/gitmops](https://github.com/waja/gitmops) (today)
-- [Add SPDX license identifiers to source files](https://github.com/waja/gitmops/pull/16) on [waja/gitmops](https://github.com/waja/gitmops) (today)
-- [Add GPL-3.0-or-later license](https://github.com/waja/gitmops/pull/14) on [waja/gitmops](https://github.com/waja/gitmops) (today)
-- [Extend CI with shfmt and actionlint](https://github.com/waja/gitmops/pull/12) on [waja/gitmops](https://github.com/waja/gitmops) (today)
+- [Log git&#39;s reason for a failed clone or fetch, redact URL credentials](https://github.com/waja/gitmops/pull/31) on [waja/gitmops](https://github.com/waja/gitmops) (today)
+- [Check the test helper, cancel superseded PR runs, smoke-test install.sh](https://github.com/waja/gitmops/pull/30) on [waja/gitmops](https://github.com/waja/gitmops) (today)
+- [Bring CLAUDE.md up to date with the repository](https://github.com/waja/gitmops/pull/29) on [waja/gitmops](https://github.com/waja/gitmops) (today)
+- [Require development as the source of pull requests into master](https://github.com/waja/gitmops/pull/28) on [waja/gitmops](https://github.com/waja/gitmops) (today)
+- [Harden stack names, config file, lock descriptor and dependency checks](https://github.com/waja/gitmops/pull/27) on [waja/gitmops](https://github.com/waja/gitmops) (today)
 
 ### 📓 Gists I wrote
 
