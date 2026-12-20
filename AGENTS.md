@@ -376,6 +376,12 @@ When this strategy is adopted:
   must be documented in its local `AGENTS.md` and must not automatically extend
   to code or technical project communication.
 
+## AI-generated content and links
+
+- Do not include links to private AI conversations, sessions, generated artifacts, or workspace resources in commit messages, issues, pull requests, or comments.
+- Do not add tracking or promotional AI links. Keep attribution factual and include it only when required or genuinely relevant.
+- Links to relevant public documentation, specifications, and source repositories remain allowed, including AI-related resources.
+
 ## Communication and Completion
 
 - Explain material implementation choices and trade-offs briefly. Discuss
