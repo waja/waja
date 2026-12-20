@@ -9,19 +9,19 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
+- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (today)
 - [waja/docker-mojolicious](https://github.com/waja/docker-mojolicious) - Docker image for mojolicious (1 day ago)
 - [waja/docker-garbd](https://github.com/waja/docker-garbd) - Docker image for garbd (1 day ago)
 - [waja/docker-php84-fpm](https://github.com/waja/docker-php84-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.4-fpm-alpine (2 days ago)
-- [waja/docker-nginx](https://github.com/waja/docker-nginx) - Alpine container image with installed nginx (2 days ago)
-- [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) - Docker image for calcardbackup: https://codeberg.org/BernieO/calcardbackup (2 days ago)
+- [waja/docker-speedtest](https://github.com/waja/docker-speedtest) - Docker image for speedtest-cli: https://github.com/sivel/speedtest-cli (2 days ago)
 
 ### 🌱 My latest projects
 
+- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape
 - [waja/ssh-pqc-audit](https://github.com/waja/ssh-pqc-audit) - 
 - [waja/docker-php86-fpm](https://github.com/waja/docker-php86-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.6-fpm-alpine
 - [waja/vacation-manager](https://github.com/waja/vacation-manager) - 
 - [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible
-- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI
 
 
 
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
-- [Add NetBox LibreNMS plugin](https://github.com/tmtde/docker-netbox/pull/318) on [tmtde/docker-netbox](https://github.com/tmtde/docker-netbox) (1 day ago)
-- [feat(storage): restart from known-good external mounts baseline](https://github.com/waja/ansible-openwrt/pull/225) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (3 days ago)
-- [docs: require loading shared agent guidelines](https://github.com/waja/KochenMitKI/pull/61) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (3 days ago)
-- [docs: require loading shared agent guidelines](https://github.com/waja/docker-calcardbackup/pull/277) on [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) (3 days ago)
-- [fix: hardened_malloc tag verification by using GrapheneOS allowed_sig…](https://github.com/hoellen/docker-nextcloud/pull/199) on [hoellen/docker-nextcloud](https://github.com/hoellen/docker-nextcloud) (3 days ago)
+- [Add SPDX license identifiers to source files](https://github.com/waja/gitmops/pull/16) on [waja/gitmops](https://github.com/waja/gitmops) (today)
+- [Add GPL-3.0-or-later license](https://github.com/waja/gitmops/pull/14) on [waja/gitmops](https://github.com/waja/gitmops) (today)
+- [Extend CI with shfmt and actionlint](https://github.com/waja/gitmops/pull/12) on [waja/gitmops](https://github.com/waja/gitmops) (today)
+- [Add CI workflow (shellcheck and bats)](https://github.com/waja/gitmops/pull/10) on [waja/gitmops](https://github.com/waja/gitmops) (today)
+- [Reconciler core: sync, plan, dry-run, status, adopt](https://github.com/waja/gitmops/pull/8) on [waja/gitmops](https://github.com/waja/gitmops) (today)
 
 ### 📓 Gists I wrote
 
