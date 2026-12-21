@@ -8,6 +8,8 @@ readonly PROJECT_ID="PVT_kwHOABYeYM4Bwoa6"
 readonly STATUS_FIELD_ID="PVTSSF_lAHOABYeYM4Bwoa6zhuj638"
 readonly TODO_OPTION_ID="f75ad846"
 
+# Retry transient GitHub secondary/primary rate limits without mixing stderr
+# into successful command output.
 gh_api() {
   local attempt=0
   local delay=30
@@ -16,6 +18,7 @@ gh_api() {
   local error_output
 
   error_file="$(mktemp)"
+
   while true; do
     if output="$(gh api "$@" 2>"$error_file")"; then
       if [[ -s "$error_file" ]]; then
@@ -94,7 +97,7 @@ existing_data="$(gh_api graphql --paginate \
     }
   }' \
   -f projectId="$PROJECT_ID" \
-  --jq '.data.node.items.nodes[] | select(.content.id != null) | [.content.id, .id, ([.fieldValues.nodes[]? | select(.field.id == "PVTSSF_lAHOABYeYM4Bwoa6zhuj638") | .optionId][0] // ""), (.isArchived | tostring), (.content.state // "")] | @tsv')"
+  --jq '.data.node.items.nodes[] | select(.content.id != null) | [.content.id, .id, ([.fieldValues.nodes[]? | select(.field.id == "PVTSSF_lAHOABYeYM4Bwoa6zhuj638") | .optionId][0] // "__NO_STATUS__"), (.isArchived | tostring), (.content.state // "")] | @tsv')"
 
 declare -A existing=()
 declare -A existing_status=()
@@ -103,6 +106,7 @@ declare -A existing_state=()
 while IFS=$'\t' read -r content_id item_id status_option_id is_archived content_state; do
   [[ -n "$content_id" && -n "$item_id" ]] || continue
   existing["$content_id"]="$item_id"
+  [[ "$status_option_id" != "__NO_STATUS__" ]] || status_option_id=""
   existing_status["$content_id"]="$status_option_id"
   existing_archived["$content_id"]="$is_archived"
   existing_state["$content_id"]="$content_state"
