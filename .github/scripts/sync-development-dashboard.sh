@@ -18,7 +18,9 @@ gh_api() {
   error_file="$(mktemp)"
   while true; do
     if output="$(gh api "$@" 2>"$error_file")"; then
-      if [[ -s "$error_file" ]]; then cat "$error_file" >&2; fi
+      if [[ -s "$error_file" ]]; then
+        cat "$error_file" >&2
+      fi
       rm -f "$error_file"
       printf '%s\n' "$output"
       return 0
@@ -82,8 +84,8 @@ existing_data="$(gh_api graphql --paginate \
               }
             }
             content {
-              ... on Issue { id }
-              ... on PullRequest { id }
+              ... on Issue { id state }
+              ... on PullRequest { id state }
             }
           }
           pageInfo { hasNextPage endCursor }
@@ -92,35 +94,25 @@ existing_data="$(gh_api graphql --paginate \
     }
   }' \
   -f projectId="$PROJECT_ID" \
-  --jq '.data.node.items.nodes[] | select(.content.id != null) | [.content.id, .id, ([.fieldValues.nodes[]? | select(.field.id == "PVTSSF_lAHOABYeYM4Bwoa6zhuj638") | .optionId][0] // ""), (.isArchived | tostring)] | @tsv')"
+  --jq '.data.node.items.nodes[] | select(.content.id != null) | [.content.id, .id, ([.fieldValues.nodes[]? | select(.field.id == "PVTSSF_lAHOABYeYM4Bwoa6zhuj638") | .optionId][0] // ""), (.isArchived | tostring), (.content.state // "")] | @tsv')"
 
 declare -A existing=()
 declare -A existing_status=()
 declare -A existing_archived=()
-while IFS=$'\t' read -r content_id item_id status_option_id is_archived; do
+declare -A existing_state=()
+while IFS=$'\t' read -r content_id item_id status_option_id is_archived content_state; do
   [[ -n "$content_id" && -n "$item_id" ]] || continue
   existing["$content_id"]="$item_id"
   existing_status["$content_id"]="$status_option_id"
   existing_archived["$content_id"]="$is_archived"
+  existing_state["$content_id"]="$content_state"
 done <<< "$existing_data"
-
-echo "Finding non-archived repositories owned by ${OWNER}..."
-repo_data="$(gh_api --paginate "/user/repos?affiliation=owner&per_page=100" \
-  --jq '.[] | select(.owner.login == "waja" and .archived == false) | .full_name')"
-
-if [[ -z "$repo_data" ]]; then
-  echo "No non-archived repositories found for ${OWNER}." >&2
-  exit 1
-fi
-
-mapfile -t repositories <<< "$repo_data"
-printf 'Repositories to scan: %s\n' "${#repositories[@]}"
-printf 'Existing project items: %s\n' "${#existing[@]}"
 
 scanned=0
 added=0
 repaired=0
 completed=0
+reopened=0
 
 set_status() {
   local item_id="$1"
@@ -144,10 +136,48 @@ set_status() {
     --jq '.data.updateProjectV2ItemFieldValue.projectV2Item.id' >/dev/null
 }
 
+# Reconcile existing, non-archived cards directly from their GraphQL state.
+# This avoids enumerating every closed issue in every repository.
+for content_id in "${!existing[@]}"; do
+  [[ "${existing_archived[$content_id]}" != "true" ]] || continue
+
+  item_id="${existing[$content_id]}"
+  current_status="${existing_status[$content_id]}"
+  content_state="${existing_state[$content_id]}"
+
+  if [[ "$content_state" == "CLOSED" && "$current_status" != "$done_option_id" ]]; then
+    echo "Marking closed dashboard item Done: $content_id"
+    set_status "$item_id" "$done_option_id"
+    existing_status["$content_id"]="$done_option_id"
+    completed=$((completed + 1))
+    sleep 1
+  elif [[ "$content_state" == "OPEN" && "$current_status" == "$done_option_id" ]]; then
+    echo "Resetting reopened dashboard item to Todo: $content_id"
+    set_status "$item_id" "$TODO_OPTION_ID"
+    existing_status["$content_id"]="$TODO_OPTION_ID"
+    reopened=$((reopened + 1))
+    sleep 1
+  fi
+done
+
+echo "Finding non-archived repositories owned by ${OWNER}..."
+repo_data="$(gh_api --paginate "/user/repos?affiliation=owner&per_page=100" \
+  --jq '.[] | select(.owner.login == "waja" and .archived == false) | .full_name')"
+
+if [[ -z "$repo_data" ]]; then
+  echo "No non-archived repositories found for ${OWNER}." >&2
+  exit 1
+fi
+
+mapfile -t repositories <<< "$repo_data"
+printf 'Repositories to scan: %s\n' "${#repositories[@]}"
+printf 'Existing project items: %s\n' "${#existing[@]}"
+
 for repo in "${repositories[@]}"; do
   scanned=$((scanned + 1))
   echo "[${scanned}/${#repositories[@]}] ${repo}"
 
+  # The Issues endpoint also returns pull requests, so one listing covers both.
   open_items="$(gh_api --paginate "repos/${repo}/issues?state=open&per_page=100" \
     --jq '.[] | [.node_id, .html_url] | @tsv')"
 
@@ -185,24 +215,6 @@ for repo in "${repositories[@]}"; do
     sleep 1
   done <<< "$open_items"
 
-  closed_items="$(gh_api --paginate "repos/${repo}/issues?state=closed&per_page=100" \
-    --jq '.[] | [.node_id, .html_url] | @tsv')"
-
-  while IFS=$'\t' read -r content_id item_url; do
-    [[ -n "$content_id" ]] || continue
-    item_id="${existing[$content_id]-}"
-    [[ -n "$item_id" ]] || continue
-    [[ "${existing_archived[$content_id]}" != "true" ]] || continue
-
-    if [[ "${existing_status[$content_id]}" != "$done_option_id" ]]; then
-      echo "Marking Done: ${item_url}"
-      set_status "$item_id" "$done_option_id"
-      existing_status["$content_id"]="$done_option_id"
-      completed=$((completed + 1))
-      sleep 1
-    fi
-  done <<< "$closed_items"
-
   sleep 1
 done
 
@@ -212,3 +224,4 @@ printf 'Existing project items: %s\n' "${#existing[@]}"
 printf 'New open items added: %s\n' "$added"
 printf 'Existing open items repaired to Todo: %s\n' "$repaired"
 printf 'Closed existing items marked Done: %s\n' "$completed"
+printf 'Reopened existing items reset to Todo: %s\n' "$reopened"
