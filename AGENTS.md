@@ -317,8 +317,8 @@ When this strategy is adopted:
   potentially unsafe defaults.
 - Be especially careful when running code or workflows from pull requests in
   privileged contexts.
-- Review new external dependencies, container images, and downloaded scripts
-  for provenance, version pinning, and security implications.
+- Review new external dependencies, container images, downloaded scripts, and
+  external actions for provenance, version pinning, and security implications.
 - Pin third-party GitHub Actions to their full, immutable commit SHA. Include a
   human-readable version tag in a comment (for example,
   `actions/checkout@<full-commit-sha> # v4`). Do not use mutable version tags or
