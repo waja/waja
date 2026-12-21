@@ -1,0 +1,29 @@
+name: Sync Development Dashboard
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: development-dashboard-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Add new open issues and pull requests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+
+      - name: Sync open work items
+        env:
+          GH_TOKEN: ${{ secrets.PERSONAL_GITHUB_TOKEN }}
+        run: bash .github/scripts/sync-development-dashboard.sh
