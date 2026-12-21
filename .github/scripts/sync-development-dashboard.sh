@@ -8,25 +8,36 @@ readonly PROJECT_ID="PVT_kwHOABYeYM4Bwoa6"
 readonly STATUS_FIELD_ID="PVTSSF_lAHOABYeYM4Bwoa6zhuj638"
 readonly TODO_OPTION_ID="f75ad846"
 
-# Retry transient GitHub secondary/primary rate limits without hiding other errors.
+# Retry transient GitHub secondary/primary rate limits without mixing stderr
+# into successful command output.
 gh_api() {
   local attempt=0
   local delay=30
   local output
+  local error_file
+  local error_output
+
+  error_file="$(mktemp)"
 
   while true; do
-    if output="$(gh api "$@" 2>&1)"; then
+    if output="$(gh api "$@" 2>"$error_file")"; then
+      if [[ -s "$error_file" ]]; then
+        cat "$error_file" >&2
+      fi
+      rm -f "$error_file"
       printf '%s\n' "$output"
       return 0
     fi
 
-    if [[ "$output" =~ (secondary[[:space:]]rate[[:space:]]limit|API[[:space:]]rate[[:space:]]limit[[:space:]]exceeded|rate[[:space:]]limit[[:space:]]exceeded|abuse[[:space:]]detection|HTTP[[:space:]]429) ]] && (( attempt < 5 )); then
+    error_output="$(cat "$error_file")"
+    if [[ "$error_output" =~ (secondary[[:space:]]rate[[:space:]]limit|API[[:space:]]rate[[:space:]]limit[[:space:]]exceeded|rate[[:space:]]limit[[:space:]]exceeded|abuse[[:space:]]detection|HTTP[[:space:]]429) ]] && (( attempt < 5 )); then
       attempt=$((attempt + 1))
       echo "GitHub rate limit encountered; retrying in ${delay}s (attempt ${attempt}/5)." >&2
       sleep "$delay"
       delay=$((delay * 2))
     else
-      printf '%s\n' "$output" >&2
+      cat "$error_file" >&2
+      rm -f "$error_file"
       return 1
     fi
   done
@@ -34,10 +45,10 @@ gh_api() {
 
 echo "Reading existing items from Development Dashboard (#3)..."
 existing_ids="$(gh_api graphql --paginate \
-  -f query='query($endCursor: String) {
-    node(id: "PVT_kwHOABYeYM4Bwoa6") {
+  -f query='query($projectId: ID!, $endCursor: String) {
+    node(id: $projectId) {
       ... on ProjectV2 {
-        items(first: 100, after: $endCursor) {
+        items(first: 100, after: $endCursor, archivedStates: [ARCHIVED, NOT_ARCHIVED]) {
           nodes {
             content {
               ... on Issue { id }
@@ -49,6 +60,7 @@ existing_ids="$(gh_api graphql --paginate \
       }
     }
   }' \
+  -f projectId="$PROJECT_ID" \
   --jq '.data.node.items.nodes[].content.id // empty')"
 
 declare -A existing=()
@@ -57,8 +69,8 @@ while IFS= read -r content_id; do
 done <<< "$existing_ids"
 
 echo "Finding non-archived repositories owned by ${OWNER}..."
-repo_data="$(gh_api --paginate "/users/${OWNER}/repos?type=owner&per_page=100" \
-  --jq '.[] | select(.archived == false) | .full_name')"
+repo_data="$(gh_api --paginate "/user/repos?affiliation=owner&per_page=100" \
+  --jq '.[] | select(.owner.login == "waja" and .archived == false) | .full_name')"
 
 if [[ -z "$repo_data" ]]; then
   echo "No non-archived repositories found for ${OWNER}." >&2
@@ -100,8 +112,8 @@ for repo in "${repositories[@]}"; do
           item { id }
         }
       }' \
-      -F projectId="$PROJECT_ID" \
-      -F contentId="$content_id" \
+      -f projectId="$PROJECT_ID" \
+      -f contentId="$content_id" \
       --jq '.data.addProjectV2ItemById.item.id')"
 
     gh_api graphql \
@@ -115,10 +127,10 @@ for repo in "${repositories[@]}"; do
           projectV2Item { id }
         }
       }' \
-      -F projectId="$PROJECT_ID" \
-      -F itemId="$item_id" \
-      -F fieldId="$STATUS_FIELD_ID" \
-      -F optionId="$TODO_OPTION_ID" \
+      -f projectId="$PROJECT_ID" \
+      -f itemId="$item_id" \
+      -f fieldId="$STATUS_FIELD_ID" \
+      -f optionId="$TODO_OPTION_ID" \
       --jq '.data.updateProjectV2ItemFieldValue.projectV2Item.id' >/dev/null
 
     existing["$content_id"]=1
