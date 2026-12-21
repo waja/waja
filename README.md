@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
+- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (today)
+- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (today)
+- [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) - Docker image for calcardbackup: https://codeberg.org/BernieO/calcardbackup (today)
+- [waja/docker-mojolicious](https://github.com/waja/docker-mojolicious) - Docker image for mojolicious (today)
 - [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (1 day ago)
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (1 day ago)
-- [waja/docker-garbd](https://github.com/waja/docker-garbd) - Docker image for garbd (2 days ago)
-- [waja/docker-mojolicious](https://github.com/waja/docker-mojolicious) - Docker image for mojolicious (2 days ago)
-- [waja/docker-php84-fpm](https://github.com/waja/docker-php84-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.4-fpm-alpine (3 days ago)
 
 ### 🌱 My latest projects
 
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [chore(renovate): enable pip-compile updates](https://github.com/waja/ansible-openwrt/pull/227) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [Vendor complete OpenWrt root expansion script](https://github.com/waja/ansible-openwrt/pull/226) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
 - [Add the file sync for a stack&#39;s container.conf](https://github.com/waja/gitmops/pull/36) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
 - [Do not trust a pre-existing /tmp/mopstest in the test helper](https://github.com/waja/gitmops/pull/35) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
 - [Add a fake docker for the bats tests](https://github.com/waja/gitmops/pull/34) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
-- [Record the step 3 decisions in the spec](https://github.com/waja/gitmops/pull/33) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
-- [Log git&#39;s reason for a failed clone or fetch, redact URL credentials](https://github.com/waja/gitmops/pull/31) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
 
 ### 📓 Gists I wrote
 
