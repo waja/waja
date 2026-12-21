@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (today)
+- [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (today)
 - [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (today)
-- [waja/docker-calcardbackup](https://github.com/waja/docker-calcardbackup) - Docker image for calcardbackup: https://codeberg.org/BernieO/calcardbackup (today)
-- [waja/docker-mojolicious](https://github.com/waja/docker-mojolicious) - Docker image for mojolicious (today)
-- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (1 day ago)
+- [waja/postfwd](https://github.com/waja/postfwd) - Mirror of the Debian postfwd package http://packages.qa.debian.org/postfwd (today)
+- [waja/nagios-snmp-plugins](https://github.com/waja/nagios-snmp-plugins) - Mirror of the Debian nagios-snmp-plugins package http://packages.qa.debian.org/nagios-snmp-plugins (today)
+- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (today)
 
 ### 🌱 My latest projects
 
@@ -35,11 +35,10 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [fix(ci): validate Renovate-generated pip-compile locks](https://github.com/waja/ansible-openwrt/pull/230) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
 - [chore(renovate): enable pip-compile updates](https://github.com/waja/ansible-openwrt/pull/227) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
 - [Vendor complete OpenWrt root expansion script](https://github.com/waja/ansible-openwrt/pull/226) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
 - [Add the file sync for a stack&#39;s container.conf](https://github.com/waja/gitmops/pull/36) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
-- [Do not trust a pre-existing /tmp/mopstest in the test helper](https://github.com/waja/gitmops/pull/35) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
-- [Add a fake docker for the bats tests](https://github.com/waja/gitmops/pull/34) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
 
 ### 📓 Gists I wrote
 
