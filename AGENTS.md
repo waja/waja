@@ -333,8 +333,10 @@ When this strategy is adopted:
   example domains such as `example.com`, `example.net`, and `example.org`.
   For IPv4 network examples, use the documentation ranges `192.0.2.0/24`,
   `198.51.100.0/24`, and `203.0.113.0/24`; for IPv6, use
-  `2001:db8::/32`. Do not use private or production network addresses as
-  generic examples. Also use unmistakably fictional usernames, hostnames, and
+  `2001:db8::/32`. For executable examples that bind to a local interface,
+  loopback addresses such as `127.0.0.1` and `::1` are allowed. Use the
+  documentation ranges for illustrative network addresses. Do not use private
+  or production network addresses as generic examples. Also use unmistakably fictional usernames, hostnames, and
   credentials. Never use real credentials, personal data, internal hostnames,
   or production values as examples, even when publicly accessible. Ensure
   example credentials are obviously unusable and cannot be mistaken for real
