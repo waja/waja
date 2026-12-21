@@ -142,6 +142,8 @@ set_status() {
 
 # Reconcile existing, non-archived cards directly from their GraphQL state.
 # This avoids enumerating every closed issue in every repository.
+# Done is derived from GitHub state: an OPEN item manually set to Done is
+# reset to Todo on the next sync; other manually selected statuses are preserved.
 for content_id in "${!existing[@]}"; do
   [[ "${existing_archived[$content_id]}" != "true" ]] || continue
 
@@ -149,7 +151,7 @@ for content_id in "${!existing[@]}"; do
   current_status="${existing_status[$content_id]}"
   content_state="${existing_state[$content_id]}"
 
-  if [[ "$content_state" == "CLOSED" && "$current_status" != "$done_option_id" ]]; then
+  if [[ ( "$content_state" == "CLOSED" || "$content_state" == "MERGED" ) && "$current_status" != "$done_option_id" ]]; then
     echo "Marking closed dashboard item Done: $content_id"
     set_status "$item_id" "$done_option_id"
     existing_status["$content_id"]="$done_option_id"
