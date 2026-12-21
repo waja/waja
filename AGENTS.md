@@ -317,8 +317,22 @@ When this strategy is adopted:
   potentially unsafe defaults.
 - Be especially careful when running code or workflows from pull requests in
   privileged contexts.
-- Review new external actions, dependencies, container images, and downloaded
-  scripts for provenance, version pinning, and security implications.
+- Review new external dependencies, container images, and downloaded scripts
+  for provenance, version pinning, and security implications.
+- Pin third-party GitHub Actions to their full, immutable commit SHA. Include a
+  human-readable version tag in a comment (for example,
+  `actions/checkout@<full-commit-sha> # v4`). Do not use mutable version tags or
+  branch references for third-party actions. Verify that the pinned commit belongs
+  to the expected upstream repository and corresponds to the intended release.
+  Any exception must be explicitly justified and documented in the repository's
+  local `AGENTS.md`.
+- Use clearly fictional, non-sensitive example values in documentation, tests,
+  configuration examples, code samples, and generated artifacts. Prefer reserved
+  example domains such as `example.com`, `example.net`, and `example.org`, and
+  unmistakably fictional usernames, hostnames, addresses, and credentials. Never
+  use real credentials, personal data, internal hostnames, or production values
+  as examples, even when publicly accessible. Ensure example credentials are
+  obviously unusable and cannot be mistaken for real secrets.
 - Treat the repository's designated local `AGENTS.md` as authoritative for
   repository-specific project details and documented exceptions to global
   workflow defaults. Local instructions must not override the user's request,
