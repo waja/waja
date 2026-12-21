@@ -25,5 +25,5 @@ jobs:
 
       - name: Sync open work items
         env:
-          GH_TOKEN: ${{ secrets.PERSONAL_GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.DEVELOPMENT_DASHBOARD_TOKEN }}
         run: bash .github/scripts/sync-development-dashboard.sh
