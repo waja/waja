@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-: "\${GH_TOKEN:?GH_TOKEN must contain a token with repo and project scopes}"
+: "${GH_TOKEN:?GH_TOKEN must contain a token with repo and project scopes}"
 
 readonly OWNER="waja"
 readonly PROJECT_ID="PVT_kwHOABYeYM4Bwoa6"
@@ -27,7 +27,7 @@ gh_api() {
     error_output="$(cat "$error_file")"
     if [[ "$error_output" =~ (secondary[[:space:]]rate[[:space:]]limit|API[[:space:]]rate[[:space:]]limit[[:space:]]exceeded|rate[[:space:]]limit[[:space:]]exceeded|abuse[[:space:]]detection|HTTP[[:space:]]429) ]] && (( attempt < 5 )); then
       attempt=$((attempt + 1))
-      echo "GitHub rate limit encountered; retrying in \${delay}s (attempt \${attempt}/5)." >&2
+      echo "GitHub rate limit encountered; retrying in ${delay}s (attempt ${attempt}/5)." >&2
       sleep "$delay"
       delay=$((delay * 2))
     else
@@ -104,18 +104,18 @@ while IFS=$'\t' read -r content_id item_id status_option_id is_archived; do
   existing_archived["$content_id"]="$is_archived"
 done <<< "$existing_data"
 
-echo "Finding non-archived repositories owned by \${OWNER}..."
+echo "Finding non-archived repositories owned by ${OWNER}..."
 repo_data="$(gh_api --paginate "/user/repos?affiliation=owner&per_page=100" \
   --jq '.[] | select(.owner.login == "waja" and .archived == false) | .full_name')"
 
 if [[ -z "$repo_data" ]]; then
-  echo "No non-archived repositories found for \${OWNER}." >&2
+  echo "No non-archived repositories found for ${OWNER}." >&2
   exit 1
 fi
 
 mapfile -t repositories <<< "$repo_data"
-printf 'Repositories to scan: %s\n' "\${#repositories[@]}"
-printf 'Existing project items: %s\n' "\${#existing[@]}"
+printf 'Repositories to scan: %s\n' "${#repositories[@]}"
+printf 'Existing project items: %s\n' "${#existing[@]}"
 
 scanned=0
 added=0
@@ -144,29 +144,29 @@ set_status() {
     --jq '.data.updateProjectV2ItemFieldValue.projectV2Item.id' >/dev/null
 }
 
-for repo in "\${repositories[@]}"; do
+for repo in "${repositories[@]}"; do
   scanned=$((scanned + 1))
-  echo "[\${scanned}/\${#repositories[@]}] \${repo}"
+  echo "[${scanned}/${#repositories[@]}] ${repo}"
 
-  open_items="$(gh_api --paginate "repos/\${repo}/issues?state=open&per_page=100" \
+  open_items="$(gh_api --paginate "repos/${repo}/issues?state=open&per_page=100" \
     --jq '.[] | [.node_id, .html_url] | @tsv')"
 
   while IFS=$'\t' read -r content_id item_url; do
     [[ -n "$content_id" ]] || continue
 
-    if [[ -n "\${existing[$content_id]+present}" ]]; then
+    if [[ -n "${existing[$content_id]+present}" ]]; then
       # Repair a previous add-success/status-failure without overwriting a
       # status that a user has deliberately selected.
-      if [[ "\${existing_archived[$content_id]}" != "true" && -z "\${existing_status[$content_id]}" ]]; then
-        echo "Repairing missing Todo status: \${item_url}"
-        set_status "\${existing[$content_id]}" "$TODO_OPTION_ID"
+      if [[ "${existing_archived[$content_id]}" != "true" && -z "${existing_status[$content_id]}" ]]; then
+        echo "Repairing missing Todo status: ${item_url}"
+        set_status "${existing[$content_id]}" "$TODO_OPTION_ID"
         existing_status["$content_id"]="$TODO_OPTION_ID"
         repaired=$((repaired + 1))
       fi
       continue
     fi
 
-    echo "Adding: \${item_url}"
+    echo "Adding: ${item_url}"
     item_id="$(gh_api graphql \
       -f query='mutation($projectId: ID!, $contentId: ID!) {
         addProjectV2ItemById(input: {projectId: $projectId, contentId: $contentId}) {
@@ -185,17 +185,17 @@ for repo in "\${repositories[@]}"; do
     sleep 1
   done <<< "$open_items"
 
-  closed_items="$(gh_api --paginate "repos/\${repo}/issues?state=closed&per_page=100" \
+  closed_items="$(gh_api --paginate "repos/${repo}/issues?state=closed&per_page=100" \
     --jq '.[] | [.node_id, .html_url] | @tsv')"
 
   while IFS=$'\t' read -r content_id item_url; do
     [[ -n "$content_id" ]] || continue
-    item_id="\${existing[$content_id]-}"
+    item_id="${existing[$content_id]-}"
     [[ -n "$item_id" ]] || continue
-    [[ "\${existing_archived[$content_id]}" != "true" ]] || continue
+    [[ "${existing_archived[$content_id]}" != "true" ]] || continue
 
-    if [[ "\${existing_status[$content_id]}" != "$done_option_id" ]]; then
-      echo "Marking Done: \${item_url}"
+    if [[ "${existing_status[$content_id]}" != "$done_option_id" ]]; then
+      echo "Marking Done: ${item_url}"
       set_status "$item_id" "$done_option_id"
       existing_status["$content_id"]="$done_option_id"
       completed=$((completed + 1))
@@ -208,7 +208,7 @@ done
 
 echo
 printf 'Repositories scanned: %s\n' "$scanned"
-printf 'Existing project items: %s\n' "\${#existing[@]}"
+printf 'Existing project items: %s\n' "${#existing[@]}"
 printf 'New open items added: %s\n' "$added"
 printf 'Existing open items repaired to Todo: %s\n' "$repaired"
 printf 'Closed existing items marked Done: %s\n' "$completed"
