@@ -35,9 +35,9 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [Replace negated grep assertions that errexit ignores](https://github.com/waja/gitmops/pull/39) on [waja/gitmops](https://github.com/waja/gitmops) (today)
 - [Add the Icinga plugin check_gitmops](https://github.com/waja/gitmops/pull/38) on [waja/gitmops](https://github.com/waja/gitmops) (today)
 - [fix(ci): validate Renovate-generated pip-compile locks](https://github.com/waja/ansible-openwrt/pull/230) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
-- [chore(renovate): enable pip-compile updates](https://github.com/waja/ansible-openwrt/pull/227) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
 
 ### 📓 Gists I wrote
 
