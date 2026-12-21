@@ -35,10 +35,9 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [Add the Icinga plugin check_gitmops](https://github.com/waja/gitmops/pull/38) on [waja/gitmops](https://github.com/waja/gitmops) (today)
 - [fix(ci): validate Renovate-generated pip-compile locks](https://github.com/waja/ansible-openwrt/pull/230) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
 - [chore(renovate): enable pip-compile updates](https://github.com/waja/ansible-openwrt/pull/227) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
-- [Vendor complete OpenWrt root expansion script](https://github.com/waja/ansible-openwrt/pull/226) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
-- [Add the file sync for a stack&#39;s container.conf](https://github.com/waja/gitmops/pull/36) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
 
 ### 📓 Gists I wrote
 
