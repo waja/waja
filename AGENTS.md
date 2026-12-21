@@ -322,7 +322,8 @@ When this strategy is adopted:
 - Pin third-party GitHub Actions to their full, immutable commit SHA. Include a
   human-readable version tag in a comment (for example,
   `actions/checkout@<full-commit-sha> # v4`). Do not use mutable version tags or
-  branch references for third-party actions. Verify that the pinned commit belongs
+  branch references for third-party actions. Verify that the pinned commit
+  belongs
   to the expected upstream repository and corresponds to the intended release.
   Keep pinned action versions up to date using an automated dependency update
   tool such as Renovate or Dependabot. Any exception must be explicitly
