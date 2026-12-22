@@ -7,6 +7,7 @@ readonly OWNER="waja"
 readonly PROJECT_ID="PVT_kwHOABYeYM4Bwoa6"
 readonly STATUS_FIELD_ID="PVTSSF_lAHOABYeYM4Bwoa6zhuj638"
 readonly TODO_OPTION_ID="f75ad846"
+readonly DRY_RUN="${DRY_RUN:-false}"
 
 # Retry transient GitHub secondary/primary rate limits without mixing stderr
 # into successful command output.
@@ -63,8 +64,10 @@ done_option_id="$(gh_api graphql \
   --jq '.data.node.fields.nodes[] | select(.id == "PVTSSF_lAHOABYeYM4Bwoa6zhuj638") | .options[] | select(.name == "Done") | .id')"
 
 if [[ -z "$done_option_id" ]]; then
-  echo "The Status field has no 'Done' option; refusing to update closed items." >&2
-  exit 1
+  echo "Warning: no 'Done' option; closed-item reconciliation will be skipped." >&2
+fi
+if [[ "$DRY_RUN" == "true" ]]; then
+  echo "DRY RUN: no GitHub mutations will be performed."
 fi
 
 echo "Reading existing items from Development Dashboard (#3)..."
@@ -117,21 +120,22 @@ added=0
 repaired=0
 completed=0
 reopened=0
+failed=0
 
 set_status() {
   local item_id="$1"
   local option_id="$2"
 
+  if [[ "$DRY_RUN" == "true" ]]; then
+    echo "DRY RUN: would set item $item_id to option $option_id"
+    return 0
+  fi
   gh_api graphql \
     -f query='mutation($projectId: ID!, $itemId: ID!, $fieldId: ID!, $optionId: String!) {
       updateProjectV2ItemFieldValue(input: {
-        projectId: $projectId,
-        itemId: $itemId,
-        fieldId: $fieldId,
+        projectId: $projectId, itemId: $itemId, fieldId: $fieldId,
         value: {singleSelectOptionId: $optionId}
-      }) {
-        projectV2Item { id }
-      }
+      }) { projectV2Item { id } }
     }' \
     -f projectId="$PROJECT_ID" \
     -f itemId="$item_id" \
@@ -140,32 +144,43 @@ set_status() {
     --jq '.data.updateProjectV2ItemFieldValue.projectV2Item.id' >/dev/null
 }
 
-# Reconcile existing, non-archived cards directly from their GraphQL state.
-# This avoids enumerating every closed issue in every repository.
-# Done is derived from GitHub state: an OPEN item manually set to Done is
-# reset to Todo on the next sync; other manually selected statuses are preserved.
+# Reconcile existing, non-archived cards before repository discovery.
+# Missing Todo statuses are repaired here for all existing open cards,
+# including cards in repositories that are not part of discovery.
+# GitHub Projects has no compare-and-set, so concurrent manual edits can race.
 for content_id in "${!existing[@]}"; do
   [[ "${existing_archived[$content_id]}" != "true" ]] || continue
-
   item_id="${existing[$content_id]}"
   current_status="${existing_status[$content_id]}"
   content_state="${existing_state[$content_id]}"
-
-  if [[ ( "$content_state" == "CLOSED" || "$content_state" == "MERGED" ) && "$current_status" != "$done_option_id" ]]; then
-    echo "Marking closed dashboard item Done: $content_id"
-    set_status "$item_id" "$done_option_id"
-    existing_status["$content_id"]="$done_option_id"
-    completed=$((completed + 1))
+  target_status=""
+  if [[ "$content_state" == "CLOSED" || "$content_state" == "MERGED" ]]; then
+    [[ -n "$done_option_id" && "$current_status" != "$done_option_id" ]] && target_status="$done_option_id"
+  elif [[ "$content_state" == "OPEN" ]]; then
+    if [[ -z "$current_status" ]]; then
+      target_status="$TODO_OPTION_ID"
+      echo "Repairing missing Todo status: $content_id"
+    elif [[ -n "$done_option_id" && "$current_status" == "$done_option_id" ]]; then
+      target_status="$TODO_OPTION_ID"
+      echo "Resetting reopened dashboard item to Todo: $content_id"
+    fi
+  fi
+  [[ -n "$target_status" ]] || continue
+  if set_status "$item_id" "$target_status"; then
+    existing_status["$content_id"]="$target_status"
+    if [[ "$target_status" == "$TODO_OPTION_ID" && "$current_status" == "$done_option_id" ]]; then
+      reopened=$((reopened + 1))
+    elif [[ "$target_status" == "$TODO_OPTION_ID" ]]; then
+      repaired=$((repaired + 1))
+    else
+      completed=$((completed + 1))
+    fi
     sleep 1
-  elif [[ "$content_state" == "OPEN" && "$current_status" == "$done_option_id" ]]; then
-    echo "Resetting reopened dashboard item to Todo: $content_id"
-    set_status "$item_id" "$TODO_OPTION_ID"
-    existing_status["$content_id"]="$TODO_OPTION_ID"
-    reopened=$((reopened + 1))
-    sleep 1
+  else
+    echo "Warning: failed to update status for $content_id; continuing." >&2
+    failed=$((failed + 1))
   fi
 done
-
 echo "Finding non-archived repositories owned by ${OWNER}..."
 repo_data="$(gh_api --paginate "/user/repos?affiliation=owner&per_page=100" \
   --jq '.[] | select(.owner.login == "waja" and .archived == false) | .full_name')"
@@ -191,14 +206,12 @@ for repo in "${repositories[@]}"; do
     [[ -n "$content_id" ]] || continue
 
     if [[ -n "${existing[$content_id]+present}" ]]; then
-      # Repair a previous add-success/status-failure without overwriting a
-      # status that a user has deliberately selected.
-      if [[ "${existing_archived[$content_id]}" != "true" && -z "${existing_status[$content_id]}" ]]; then
-        echo "Repairing missing Todo status: ${item_url}"
-        set_status "${existing[$content_id]}" "$TODO_OPTION_ID"
-        existing_status["$content_id"]="$TODO_OPTION_ID"
-        repaired=$((repaired + 1))
-      fi
+      continue
+    fi
+
+    if [[ "$DRY_RUN" == "true" ]]; then
+      echo "DRY RUN: would add ${item_url} with Todo status"
+      added=$((added + 1))
       continue
     fi
 
@@ -213,11 +226,18 @@ for repo in "${repositories[@]}"; do
       -f contentId="$content_id" \
       --jq '.data.addProjectV2ItemById.item.id')"
 
-    set_status "$item_id" "$TODO_OPTION_ID"
-    existing["$content_id"]="$item_id"
-    existing_status["$content_id"]="$TODO_OPTION_ID"
-    existing_archived["$content_id"]="false"
-    added=$((added + 1))
+    if set_status "$item_id" "$TODO_OPTION_ID"; then
+      existing["$content_id"]="$item_id"
+      existing_status["$content_id"]="$TODO_OPTION_ID"
+      existing_archived["$content_id"]="false"
+      added=$((added + 1))
+    else
+      echo "Warning: item added but Todo assignment failed: ${item_url}" >&2
+      existing["$content_id"]="$item_id"
+      existing_status["$content_id"]=""
+      existing_archived["$content_id"]="false"
+      failed=$((failed + 1))
+    fi
     sleep 1
   done <<< "$open_items"
 
@@ -231,3 +251,6 @@ printf 'New open items added: %s\n' "$added"
 printf 'Existing open items repaired to Todo: %s\n' "$repaired"
 printf 'Closed existing items marked Done: %s\n' "$completed"
 printf 'Reopened existing items reset to Todo: %s\n' "$reopened"
+
+printf "Status updates failed: %s\n" "$failed"
+if (( failed > 0 )); then exit 1; fi
