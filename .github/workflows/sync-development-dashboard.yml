@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "17 */2 * * *"
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only report planned changes; do not modify the project"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -26,4 +32,5 @@ jobs:
       - name: Sync open work items
         env:
           GH_TOKEN: ${{ secrets.DEVELOPMENT_DASHBOARD_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
         run: bash .github/scripts/sync-development-dashboard.sh
