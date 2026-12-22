@@ -6,7 +6,6 @@ set -euo pipefail
 readonly OWNER="waja"
 readonly PROJECT_ID="PVT_kwHOABYeYM4Bwoa6"
 readonly STATUS_FIELD_ID="PVTSSF_lAHOABYeYM4Bwoa6zhuj638"
-readonly TODO_OPTION_ID="f75ad846"
 readonly DRY_RUN="${DRY_RUN:-false}"
 
 # Retry transient GitHub secondary/primary rate limits without mixing stderr
@@ -62,6 +61,30 @@ done_option_id="$(gh_api graphql \
   }' \
   -f projectId="$PROJECT_ID" \
   --jq '.data.node.fields.nodes[] | select(.id == "PVTSSF_lAHOABYeYM4Bwoa6zhuj638") | .options[] | select(.name == "Done") | .id')"
+
+todo_option_id="$(gh_api graphql \
+  -f query='query($projectId: ID!) {
+    node(id: $projectId) {
+      ... on ProjectV2 {
+        fields(first: 100) {
+          nodes {
+            ... on ProjectV2SingleSelectField {
+              id
+              options { id name }
+            }
+          }
+        }
+      }
+    }
+  }' \
+  -f projectId="$PROJECT_ID" \
+  --jq '.data.node.fields.nodes[] | select(.id == "PVTSSF_lAHOABYeYM4Bwoa6zhuj638") | .options[] | select(.name == "Todo") | .id')"
+
+todo_option_missing=false
+if [[ -z "$todo_option_id" ]]; then
+  echo "Error: no 'Todo' option found; open-item status reconciliation cannot run." >&2
+  todo_option_missing=true
+fi
 
 done_option_missing=false
 if [[ -z "$done_option_id" ]]; then
@@ -123,7 +146,7 @@ repaired=0
 completed=0
 reopened=0
 failed=0
-if [[ "$done_option_missing" == "true" ]]; then
+if [[ "$done_option_missing" == "true" || "$todo_option_missing" == "true" ]]; then
   failed=$((failed + 1))
 fi
 
@@ -165,19 +188,19 @@ for content_id in "${!existing[@]}"; do
     [[ -n "$done_option_id" && "$current_status" != "$done_option_id" ]] && target_status="$done_option_id"
   elif [[ "$content_state" == "OPEN" ]]; then
     if [[ -z "$current_status" ]]; then
-      target_status="$TODO_OPTION_ID"
+      target_status="$todo_option_id"
       echo "Repairing missing Todo status: $content_id"
     elif [[ -n "$done_option_id" && "$current_status" == "$done_option_id" ]]; then
-      target_status="$TODO_OPTION_ID"
+      target_status="$todo_option_id"
       echo "Resetting reopened dashboard item to Todo: $content_id"
     fi
   fi
   [[ -n "$target_status" ]] || continue
   if set_status "$item_id" "$target_status"; then
     existing_status["$content_id"]="$target_status"
-    if [[ "$target_status" == "$TODO_OPTION_ID" && "$current_status" == "$done_option_id" ]]; then
+    if [[ "$target_status" == "$todo_option_id" && "$current_status" == "$done_option_id" ]]; then
       reopened=$((reopened + 1))
-    elif [[ "$target_status" == "$TODO_OPTION_ID" ]]; then
+    elif [[ "$target_status" == "$todo_option_id" ]]; then
       repaired=$((repaired + 1))
     else
       completed=$((completed + 1))
@@ -237,9 +260,9 @@ for repo in "${repositories[@]}"; do
       continue
     fi
 
-    if set_status "$item_id" "$TODO_OPTION_ID"; then
+    if set_status "$item_id" "$todo_option_id"; then
       existing["$content_id"]="$item_id"
-      existing_status["$content_id"]="$TODO_OPTION_ID"
+      existing_status["$content_id"]="$todo_option_id"
       existing_archived["$content_id"]="false"
       added=$((added + 1))
     else
