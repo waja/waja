@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
+- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (today)
 - [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (1 day ago)
 - [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (1 day ago)
 - [waja/postfwd](https://github.com/waja/postfwd) - Mirror of the Debian postfwd package http://packages.qa.debian.org/postfwd (1 day ago)
 - [waja/nagios-snmp-plugins](https://github.com/waja/nagios-snmp-plugins) - Mirror of the Debian nagios-snmp-plugins package http://packages.qa.debian.org/nagios-snmp-plugins (1 day ago)
-- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (1 day ago)
 
 ### 🌱 My latest projects
 
