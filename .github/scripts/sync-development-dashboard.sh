@@ -198,7 +198,7 @@ for content_id in "${!existing[@]}"; do
   [[ -n "$target_status" ]] || continue
   if set_status "$item_id" "$target_status"; then
     existing_status["$content_id"]="$target_status"
-    if [[ "$target_status" == "$todo_option_id" && "$current_status" == "$done_option_id" ]]; then
+    if [[ -n "$done_option_id" && "$target_status" == "$todo_option_id" && "$current_status" == "$done_option_id" ]]; then
       reopened=$((reopened + 1))
     elif [[ "$target_status" == "$todo_option_id" ]]; then
       repaired=$((repaired + 1))
@@ -260,11 +260,11 @@ for repo in "${repositories[@]}"; do
       continue
     fi
 
+    added=$((added + 1))
     if set_status "$item_id" "$todo_option_id"; then
       existing["$content_id"]="$item_id"
       existing_status["$content_id"]="$todo_option_id"
       existing_archived["$content_id"]="false"
-      added=$((added + 1))
     else
       echo "Warning: item added but Todo assignment failed: ${item_url}" >&2
       existing["$content_id"]="$item_id"
