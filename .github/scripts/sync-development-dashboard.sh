@@ -63,8 +63,10 @@ done_option_id="$(gh_api graphql \
   -f projectId="$PROJECT_ID" \
   --jq '.data.node.fields.nodes[] | select(.id == "PVTSSF_lAHOABYeYM4Bwoa6zhuj638") | .options[] | select(.name == "Done") | .id')"
 
+done_option_missing=false
 if [[ -z "$done_option_id" ]]; then
-  echo "Warning: no 'Done' option; closed-item reconciliation will be skipped." >&2
+  echo "Error: no 'Done' option found; closed-item reconciliation cannot run." >&2
+  done_option_missing=true
 fi
 if [[ "$DRY_RUN" == "true" ]]; then
   echo "DRY RUN: no GitHub mutations will be performed."
@@ -121,6 +123,9 @@ repaired=0
 completed=0
 reopened=0
 failed=0
+if [[ "$done_option_missing" == "true" ]]; then
+  failed=$((failed + 1))
+fi
 
 set_status() {
   local item_id="$1"
@@ -144,6 +149,8 @@ set_status() {
     --jq '.data.updateProjectV2ItemFieldValue.projectV2Item.id' >/dev/null
 }
 
+# Done is derived from GitHub state: an open item manually set to Done
+# is reset to Todo on the next sync; other manually selected statuses remain.
 # Reconcile existing, non-archived cards before repository discovery.
 # Missing Todo statuses are repaired here for all existing open cards,
 # including cards in repositories that are not part of discovery.
@@ -216,7 +223,7 @@ for repo in "${repositories[@]}"; do
     fi
 
     echo "Adding: ${item_url}"
-    item_id="$(gh_api graphql \
+    if ! item_id="$(gh_api graphql \
       -f query='mutation($projectId: ID!, $contentId: ID!) {
         addProjectV2ItemById(input: {projectId: $projectId, contentId: $contentId}) {
           item { id }
@@ -224,7 +231,11 @@ for repo in "${repositories[@]}"; do
       }' \
       -f projectId="$PROJECT_ID" \
       -f contentId="$content_id" \
-      --jq '.data.addProjectV2ItemById.item.id')"
+      --jq '.data.addProjectV2ItemById.item.id')"; then
+      echo "Warning: failed to add item: ${item_url}; continuing." >&2
+      failed=$((failed + 1))
+      continue
+    fi
 
     if set_status "$item_id" "$TODO_OPTION_ID"; then
       existing["$content_id"]="$item_id"
