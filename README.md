@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (today)
-- [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (1 day ago)
-- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (1 day ago)
-- [waja/postfwd](https://github.com/waja/postfwd) - Mirror of the Debian postfwd package http://packages.qa.debian.org/postfwd (1 day ago)
-- [waja/nagios-snmp-plugins](https://github.com/waja/nagios-snmp-plugins) - Mirror of the Debian nagios-snmp-plugins package http://packages.qa.debian.org/nagios-snmp-plugins (1 day ago)
+- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (1 day ago)
+- [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (2 days ago)
+- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (2 days ago)
+- [waja/postfwd](https://github.com/waja/postfwd) - Mirror of the Debian postfwd package http://packages.qa.debian.org/postfwd (2 days ago)
+- [waja/nagios-snmp-plugins](https://github.com/waja/nagios-snmp-plugins) - Mirror of the Debian nagios-snmp-plugins package http://packages.qa.debian.org/nagios-snmp-plugins (2 days ago)
 
 ### 🌱 My latest projects
 
@@ -35,9 +35,9 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
-- [Replace negated grep assertions that errexit ignores](https://github.com/waja/gitmops/pull/39) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
-- [Add the Icinga plugin check_gitmops](https://github.com/waja/gitmops/pull/38) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
-- [fix(ci): validate Renovate-generated pip-compile locks](https://github.com/waja/ansible-openwrt/pull/230) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
+- [Replace negated grep assertions that errexit ignores](https://github.com/waja/gitmops/pull/39) on [waja/gitmops](https://github.com/waja/gitmops) (2 days ago)
+- [Add the Icinga plugin check_gitmops](https://github.com/waja/gitmops/pull/38) on [waja/gitmops](https://github.com/waja/gitmops) (2 days ago)
+- [fix(ci): validate Renovate-generated pip-compile locks](https://github.com/waja/ansible-openwrt/pull/230) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (2 days ago)
 
 ### 📓 Gists I wrote
 
