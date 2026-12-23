@@ -13,7 +13,7 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 - [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (today)
 - [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (2 days ago)
 - [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (2 days ago)
-- [waja/postfwd](https://github.com/waja/postfwd) - Mirror of the Debian postfwd package http://packages.qa.debian.org/postfwd (2 days ago)
+- [waja/php-phalcon5](https://github.com/waja/php-phalcon5) -  (2 days ago)
 
 ### 🌱 My latest projects
 
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [feat(storage): mount external ext4 filesystems via fstab](https://github.com/waja/ansible-openwrt/pull/239) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [Pass secrets.env to compose and refuse unset variables](https://github.com/waja/gitmops/pull/51) on [waja/gitmops](https://github.com/waja/gitmops) (today)
+- [Check the example stacks repository for passwords and keys](https://github.com/waja/gitmops/pull/49) on [waja/gitmops](https://github.com/waja/gitmops) (today)
+- [Add an example stacks repository, document installation and usage](https://github.com/waja/gitmops/pull/47) on [waja/gitmops](https://github.com/waja/gitmops) (today)
 - [Deploy changed and new stacks with docker compose](https://github.com/waja/gitmops/pull/45) on [waja/gitmops](https://github.com/waja/gitmops) (today)
-- [Prepare the state and backup handling for the deploy path](https://github.com/waja/gitmops/pull/44) on [waja/gitmops](https://github.com/waja/gitmops) (today)
-- [build: preserve Python version in pip-compile lockfile headers](https://github.com/waja/ansible-openwrt/pull/238) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
-- [ci(renovate): normalize pip-compile lockfile headers](https://github.com/waja/ansible-openwrt/pull/236) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
-- [Briefing: soak time, veto hook and opt-in data copy](https://github.com/waja/gitmops/pull/43) on [waja/gitmops](https://github.com/waja/gitmops) (today)
 
 ### 📓 Gists I wrote
 
