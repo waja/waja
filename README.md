@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [Restrict what the gitmops service can write](https://github.com/waja/gitmops/pull/55) on [waja/gitmops](https://github.com/waja/gitmops) (today)
+- [Recommend how to secure a gitmops that runs as root](https://github.com/waja/gitmops/pull/54) on [waja/gitmops](https://github.com/waja/gitmops) (today)
 - [feat(storage): mount external ext4 filesystems via fstab](https://github.com/waja/ansible-openwrt/pull/239) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
 - [Pass secrets.env to compose and refuse unset variables](https://github.com/waja/gitmops/pull/51) on [waja/gitmops](https://github.com/waja/gitmops) (today)
 - [Check the example stacks repository for passwords and keys](https://github.com/waja/gitmops/pull/49) on [waja/gitmops](https://github.com/waja/gitmops) (today)
-- [Add an example stacks repository, document installation and usage](https://github.com/waja/gitmops/pull/47) on [waja/gitmops](https://github.com/waja/gitmops) (today)
-- [Deploy changed and new stacks with docker compose](https://github.com/waja/gitmops/pull/45) on [waja/gitmops](https://github.com/waja/gitmops) (today)
 
 ### 📓 Gists I wrote
 
