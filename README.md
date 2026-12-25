@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
-- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (today)
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (1 day ago)
-- [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (3 days ago)
-- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (3 days ago)
-- [waja/php-phalcon5](https://github.com/waja/php-phalcon5) -  (3 days ago)
+- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (1 day ago)
+- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (2 days ago)
+- [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (4 days ago)
+- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (4 days ago)
+- [waja/php-phalcon5](https://github.com/waja/php-phalcon5) -  (4 days ago)
 
 ### 🌱 My latest projects
 
@@ -27,7 +27,7 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔭 Latest releases I've contributed to
 
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) ([0.1.0](https://github.com/waja/ansible-openwrt/releases/tag/0.1.0), 1 month ago) - Openwrt Ansible
+- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) ([0.1.0](https://github.com/waja/ansible-openwrt/releases/tag/0.1.0), 2 months ago) - Openwrt Ansible
 - [waja/monitoring-plugins-cyconet](https://github.com/waja/monitoring-plugins-cyconet) ([debian/26.20260902](https://github.com/waja/monitoring-plugins-cyconet/releases/tag/debian/26.20260902), 3 months ago) - Monitoring plugins compatible to Nagios/Icinga/Naemon
 - [monitoring-plugins/monitoring-plugins](https://github.com/monitoring-plugins/monitoring-plugins) ([v3.0.3](https://github.com/monitoring-plugins/monitoring-plugins/releases/tag/v3.0.3), 4 months ago) - A suite of Monitoring Plugins (formerly known as nagios-plugins)
 - [waja/backuppc-helper](https://github.com/waja/backuppc-helper) ([debian/0.2.0](https://github.com/waja/backuppc-helper/releases/tag/debian/0.2.0), 5 months ago) - helper scripts used by backuppc to create LVM snapshots
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
-- [ci: validate recipes against the recipe template](https://github.com/waja/KochenMitKI/pull/66) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
-- [Restrict what the gitmops service can write](https://github.com/waja/gitmops/pull/55) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
-- [Recommend how to secure a gitmops that runs as root](https://github.com/waja/gitmops/pull/54) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
-- [feat(storage): mount external ext4 filesystems via fstab](https://github.com/waja/ansible-openwrt/pull/239) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
-- [Pass secrets.env to compose and refuse unset variables](https://github.com/waja/gitmops/pull/51) on [waja/gitmops](https://github.com/waja/gitmops) (1 day ago)
+- [ci: validate recipes against the recipe template](https://github.com/waja/KochenMitKI/pull/66) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (1 day ago)
+- [Restrict what the gitmops service can write](https://github.com/waja/gitmops/pull/55) on [waja/gitmops](https://github.com/waja/gitmops) (2 days ago)
+- [Recommend how to secure a gitmops that runs as root](https://github.com/waja/gitmops/pull/54) on [waja/gitmops](https://github.com/waja/gitmops) (2 days ago)
+- [feat(storage): mount external ext4 filesystems via fstab](https://github.com/waja/ansible-openwrt/pull/239) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (2 days ago)
+- [Pass secrets.env to compose and refuse unset variables](https://github.com/waja/gitmops/pull/51) on [waja/gitmops](https://github.com/waja/gitmops) (2 days ago)
 
 ### 📓 Gists I wrote
 
