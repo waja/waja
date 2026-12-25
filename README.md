@@ -12,7 +12,7 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 - [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (today)
 - [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (1 day ago)
 - [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (2 days ago)
-- [waja/php-phalcon5](https://github.com/waja/php-phalcon5) -  (4 days ago)
+- [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (4 days ago)
 - [waja/nagios-snmp-plugins](https://github.com/waja/nagios-snmp-plugins) - Mirror of the Debian nagios-snmp-plugins package http://packages.qa.debian.org/nagios-snmp-plugins (4 days ago)
 
 ### 🌱 My latest projects
@@ -35,11 +35,10 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [feat: show servings, times and the recipe version in the PDFs](https://github.com/waja/KochenMitKI/pull/75) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
 - [feat: improve the layout of the recipe PDFs](https://github.com/waja/KochenMitKI/pull/71) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
 - [feat: migrate all recipes to the recipe template](https://github.com/waja/KochenMitKI/pull/70) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
 - [ci: validate recipes against the recipe template](https://github.com/waja/KochenMitKI/pull/66) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (1 day ago)
-- [Restrict what the gitmops service can write](https://github.com/waja/gitmops/pull/55) on [waja/gitmops](https://github.com/waja/gitmops) (2 days ago)
-- [Recommend how to secure a gitmops that runs as root](https://github.com/waja/gitmops/pull/54) on [waja/gitmops](https://github.com/waja/gitmops) (2 days ago)
 
 ### 📓 Gists I wrote
 
