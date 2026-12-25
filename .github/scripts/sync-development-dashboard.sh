@@ -5,7 +5,7 @@ set -euo pipefail
 
 readonly OWNER="waja"
 readonly PROJECT_ID="PVT_kwHOABYeYM4Bwoa6"
-readonly STATUS_FIELD_ID="PVTSSF_lAHOABYeYM4Bwoa6zhuj638"
+readonly STATUS_FIELD_ID="PVTSSF_lAHOABYeYM4Bwoa6zhuj5q8"
 readonly DRY_RUN="${DRY_RUN:-false}"
 
 # Retry transient GitHub secondary/primary rate limits without mixing stderr
@@ -60,7 +60,7 @@ done_option_id="$(gh_api graphql \
     }
   }' \
   -f projectId="$PROJECT_ID" \
-  --jq '.data.node.fields.nodes[] | select(.id == "PVTSSF_lAHOABYeYM4Bwoa6zhuj638") | .options[] | select(.name == "Done") | .id')"
+  --jq '.data.node.fields.nodes[] | select(.id == "'"$STATUS_FIELD_ID"'") | .options[] | select(.name == "Done") | .id')"
 
 todo_option_id="$(gh_api graphql \
   -f query='query($projectId: ID!) {
@@ -78,7 +78,7 @@ todo_option_id="$(gh_api graphql \
     }
   }' \
   -f projectId="$PROJECT_ID" \
-  --jq '.data.node.fields.nodes[] | select(.id == "PVTSSF_lAHOABYeYM4Bwoa6zhuj638") | .options[] | select(.name == "Todo") | .id')"
+  --jq '.data.node.fields.nodes[] | select(.id == "'"$STATUS_FIELD_ID"'") | .options[] | select(.name == "Todo") | .id')"
 
 todo_option_missing=false
 if [[ -z "$todo_option_id" ]]; then
@@ -125,7 +125,7 @@ existing_data="$(gh_api graphql --paginate \
     }
   }' \
   -f projectId="$PROJECT_ID" \
-  --jq '.data.node.items.nodes[] | select(.content.id != null) | [.content.id, .id, ([.fieldValues.nodes[]? | select(.field.id == "PVTSSF_lAHOABYeYM4Bwoa6zhuj638") | .optionId][0] // "__NO_STATUS__"), (.isArchived | tostring), (.content.state // "")] | @tsv')"
+  --jq '.data.node.items.nodes[] | select(.content.id != null) | [.content.id, .id, ([.fieldValues.nodes[]? | select(.field.id == "'"$STATUS_FIELD_ID"'") | .optionId][0] // "__NO_STATUS__"), (.isArchived | tostring), (.content.state // "")] | @tsv')"
 
 declare -A existing=()
 declare -A existing_status=()
