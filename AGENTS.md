@@ -380,9 +380,14 @@ When this strategy is adopted:
 
 ## Documentation
 
-- Update documentation when behavior, configuration, interfaces, installation,
-  or supported workflows change.
-- Keep documentation accurate and consistent with the implementation.
+- When changing behavior, configuration options, defaults, interfaces, commands,
+  installation, supported workflows, or operational requirements, review and
+  update all affected documentation and examples in the same pull request.
+- Ensure examples, installation guides, migration instructions, and
+  troubleshooting sections reflect the actual current behavior.
+- Do not update unrelated documentation or introduce speculative content.
+- If documentation is intentionally deferred, explain why in the pull request
+  description.
 - Prefer concise explanations and practical examples over redundant prose.
 - Keep repository-specific setup, architecture, commands, CI details, and release
   procedures in the repository's own documentation and local `AGENTS.md`.
