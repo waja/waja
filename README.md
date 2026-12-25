@@ -12,8 +12,8 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 - [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (today)
 - [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (1 day ago)
 - [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (2 days ago)
-- [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (4 days ago)
 - [waja/php-phalcon5](https://github.com/waja/php-phalcon5) -  (4 days ago)
+- [waja/nagios-snmp-plugins](https://github.com/waja/nagios-snmp-plugins) - Mirror of the Debian nagios-snmp-plugins package http://packages.qa.debian.org/nagios-snmp-plugins (4 days ago)
 
 ### 🌱 My latest projects
 
