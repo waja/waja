@@ -9,10 +9,10 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
+- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (today)
 - [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (1 day ago)
 - [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (2 days ago)
 - [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (4 days ago)
-- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (4 days ago)
 - [waja/php-phalcon5](https://github.com/waja/php-phalcon5) -  (4 days ago)
 
 ### 🌱 My latest projects
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [feat: improve the layout of the recipe PDFs](https://github.com/waja/KochenMitKI/pull/71) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
+- [feat: migrate all recipes to the recipe template](https://github.com/waja/KochenMitKI/pull/70) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
 - [ci: validate recipes against the recipe template](https://github.com/waja/KochenMitKI/pull/66) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (1 day ago)
 - [Restrict what the gitmops service can write](https://github.com/waja/gitmops/pull/55) on [waja/gitmops](https://github.com/waja/gitmops) (2 days ago)
 - [Recommend how to secure a gitmops that runs as root](https://github.com/waja/gitmops/pull/54) on [waja/gitmops](https://github.com/waja/gitmops) (2 days ago)
-- [feat(storage): mount external ext4 filesystems via fstab](https://github.com/waja/ansible-openwrt/pull/239) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (2 days ago)
-- [Pass secrets.env to compose and refuse unset variables](https://github.com/waja/gitmops/pull/51) on [waja/gitmops](https://github.com/waja/gitmops) (2 days ago)
 
 ### 📓 Gists I wrote
 
