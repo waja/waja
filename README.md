@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
-- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (today)
-- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (today)
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (today)
-- [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (4 days ago)
-- [waja/php-phalcon5](https://github.com/waja/php-phalcon5) -  (4 days ago)
+- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (1 day ago)
+- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (1 day ago)
+- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (1 day ago)
+- [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (5 days ago)
+- [waja/php-phalcon5](https://github.com/waja/php-phalcon5) -  (5 days ago)
 
 ### 🌱 My latest projects
 
@@ -35,10 +35,10 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
-- [feat: show servings, times and the recipe version in the PDFs](https://github.com/waja/KochenMitKI/pull/75) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
-- [feat: improve the layout of the recipe PDFs](https://github.com/waja/KochenMitKI/pull/71) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
-- [feat: migrate all recipes to the recipe template](https://github.com/waja/KochenMitKI/pull/70) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
-- [ci: validate recipes against the recipe template](https://github.com/waja/KochenMitKI/pull/66) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (1 day ago)
+- [fix(router_firewall): check references by current zone name](https://github.com/waja/ansible-openwrt/pull/240) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [feat: show servings, times and the recipe version in the PDFs](https://github.com/waja/KochenMitKI/pull/75) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (1 day ago)
+- [feat: improve the layout of the recipe PDFs](https://github.com/waja/KochenMitKI/pull/71) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (1 day ago)
+- [feat: migrate all recipes to the recipe template](https://github.com/waja/KochenMitKI/pull/70) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (1 day ago)
 
 ### 📓 Gists I wrote
 
