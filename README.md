@@ -9,7 +9,7 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (2 days ago)
+- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (today)
 - [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (3 days ago)
 - [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (3 days ago)
 - [waja/postfwd](https://github.com/waja/postfwd) - Mirror of the Debian postfwd package http://packages.qa.debian.org/postfwd (1 week ago)
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [feat: add an explicit firmware upgrade workflow](https://github.com/waja/ansible-openwrt/pull/246) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [test(molecule): stop hung netifd in the default scenario](https://github.com/waja/ansible-openwrt/pull/245) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [feat(router_network): manage bridges and 802.1Q devices](https://github.com/waja/ansible-openwrt/pull/244) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [ci: install Ansible dependencies from GitHub](https://github.com/waja/ansible-openwrt/pull/243) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
 - [perf(router_firewall): read zone and rule types in one call each](https://github.com/waja/ansible-openwrt/pull/241) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (2 days ago)
-- [fix(router_firewall): check references by current zone name](https://github.com/waja/ansible-openwrt/pull/240) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (2 days ago)
-- [feat: show servings, times and the recipe version in the PDFs](https://github.com/waja/KochenMitKI/pull/75) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (3 days ago)
-- [feat: improve the layout of the recipe PDFs](https://github.com/waja/KochenMitKI/pull/71) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (3 days ago)
-- [feat: migrate all recipes to the recipe template](https://github.com/waja/KochenMitKI/pull/70) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (3 days ago)
 
 ### 📓 Gists I wrote
 
