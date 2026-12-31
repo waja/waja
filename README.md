@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (3 days ago)
-- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (6 days ago)
-- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (6 days ago)
-- [waja/postfwd](https://github.com/waja/postfwd) - Mirror of the Debian postfwd package http://packages.qa.debian.org/postfwd (1 week ago)
-- [waja/config-apt-update](https://github.com/waja/config-apt-update) - package for automatical Debian update notification via mail (1 week ago)
+- [waja/docker-php85-fpm](https://github.com/waja/docker-php85-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.5-fpm-alpine (today)
+- [waja/docker-php82-fpm](https://github.com/waja/docker-php82-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.2-fpm-alpine (today)
+- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (today)
+- [waja/docker-php84-fpm](https://github.com/waja/docker-php84-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.4-fpm-alpine (today)
+- [waja/docker-php83-fpm](https://github.com/waja/docker-php83-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.3-fpm-alpine (today)
 
 ### 🌱 My latest projects
 
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
-- [feat: add an explicit firmware upgrade workflow](https://github.com/waja/ansible-openwrt/pull/246) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (3 days ago)
-- [test(molecule): stop hung netifd in the default scenario](https://github.com/waja/ansible-openwrt/pull/245) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (3 days ago)
-- [feat(router_network): manage bridges and 802.1Q devices](https://github.com/waja/ansible-openwrt/pull/244) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (3 days ago)
-- [ci: install Ansible dependencies from GitHub](https://github.com/waja/ansible-openwrt/pull/243) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (3 days ago)
-- [perf(router_firewall): read zone and rule types in one call each](https://github.com/waja/ansible-openwrt/pull/241) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (5 days ago)
+- [fix(router_packages): retry installation after aborted downloads](https://github.com/waja/ansible-openwrt/pull/251) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [test(molecule): check rejected role input the same way everywhere](https://github.com/waja/ansible-openwrt/pull/248) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [docs(discovery): propose a secure secret handoff design](https://github.com/waja/ansible-openwrt/pull/247) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [fix(renovate): allow PHP 8.2 patch updates](https://github.com/waja/docker-php82-fpm/pull/170) on [waja/docker-php82-fpm](https://github.com/waja/docker-php82-fpm) (today)
+- [fix(renovate): allow PHP 8.3 patch updates](https://github.com/waja/docker-php83-fpm/pull/154) on [waja/docker-php83-fpm](https://github.com/waja/docker-php83-fpm) (today)
 
 ### 📓 Gists I wrote
 
