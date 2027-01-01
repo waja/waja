@@ -10,10 +10,10 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 
 - [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (today)
-- [waja/docker-php85-fpm](https://github.com/waja/docker-php85-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.5-fpm-alpine (today)
-- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (today)
-- [waja/docker-php82-fpm](https://github.com/waja/docker-php82-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.2-fpm-alpine (today)
-- [waja/docker-php84-fpm](https://github.com/waja/docker-php84-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.4-fpm-alpine (today)
+- [waja/docker-php85-fpm](https://github.com/waja/docker-php85-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.5-fpm-alpine (1 day ago)
+- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (1 day ago)
+- [waja/docker-php82-fpm](https://github.com/waja/docker-php82-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.2-fpm-alpine (1 day ago)
+- [waja/docker-php84-fpm](https://github.com/waja/docker-php84-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.4-fpm-alpine (1 day ago)
 
 ### 🌱 My latest projects
 
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
-- [feat(release): support manual PDF builds and leave out drafts](https://github.com/waja/KochenMitKI/pull/76) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
-- [fix(router_packages): retry installation after aborted downloads](https://github.com/waja/ansible-openwrt/pull/251) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
-- [test(molecule): check rejected role input the same way everywhere](https://github.com/waja/ansible-openwrt/pull/248) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
-- [docs(discovery): propose a secure secret handoff design](https://github.com/waja/ansible-openwrt/pull/247) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
-- [fix(renovate): allow PHP 8.2 patch updates](https://github.com/waja/docker-php82-fpm/pull/170) on [waja/docker-php82-fpm](https://github.com/waja/docker-php82-fpm) (today)
+- [feat: publish the recipes as a website on GitHub Pages](https://github.com/waja/KochenMitKI/pull/78) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (1 day ago)
+- [feat(release): support manual PDF builds and leave out drafts](https://github.com/waja/KochenMitKI/pull/76) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (1 day ago)
+- [fix(router_packages): retry installation after aborted downloads](https://github.com/waja/ansible-openwrt/pull/251) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
+- [test(molecule): check rejected role input the same way everywhere](https://github.com/waja/ansible-openwrt/pull/248) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
+- [docs(discovery): propose a secure secret handoff design](https://github.com/waja/ansible-openwrt/pull/247) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (1 day ago)
 
 ### 📓 Gists I wrote
 
