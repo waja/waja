@@ -11,8 +11,8 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 - [waja/docker-php86-fpm](https://github.com/waja/docker-php86-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.6-fpm-alpine (today)
 - [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (today)
+- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (today)
 - [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (today)
-- [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (2 days ago)
 - [waja/docker-php83-fpm](https://github.com/waja/docker-php83-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.3-fpm-alpine (2 days ago)
 
 ### 🌱 My latest projects
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
-- [Rezepte vom Weihnachtsessen aufnehmen](https://github.com/waja/KochenMitKI/pull/79) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
-- [chore: Update Imagick to 3.8.2](https://github.com/waja/docker-php86-fpm/pull/20) on [waja/docker-php86-fpm](https://github.com/waja/docker-php86-fpm) (1 day ago)
-- [feat: publish the recipes as a website on GitHub Pages](https://github.com/waja/KochenMitKI/pull/78) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (2 days ago)
-- [feat(release): support manual PDF builds and leave out drafts](https://github.com/waja/KochenMitKI/pull/76) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (2 days ago)
-- [fix(router_packages): retry installation after aborted downloads](https://github.com/waja/ansible-openwrt/pull/251) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (2 days ago)
+- [feat(router_network): bind interfaces to devices with their own protocol](https://github.com/waja/ansible-openwrt/pull/256) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [feat(scripts): export selected UCI secrets into an Ansible Vault file](https://github.com/waja/ansible-openwrt/pull/255) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [fix(roles): commit only the own UCI package](https://github.com/waja/ansible-openwrt/pull/254) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [fix(ci): read the latest matrix result after a re-run](https://github.com/waja/ansible-openwrt/pull/253) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (today)
+- [Rezepte vom Weihnachtsessen aufnehmen und Rezeptlinks in PDFs unterstützen](https://github.com/waja/KochenMitKI/pull/79) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
 
 ### 📓 Gists I wrote
 
