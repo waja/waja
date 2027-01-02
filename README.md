@@ -9,11 +9,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 #### 👷 I'm currently working on
 
 
-- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (1 day ago)
-- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (1 day ago)
-- [waja/docker-php85-fpm](https://github.com/waja/docker-php85-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.5-fpm-alpine (2 days ago)
+- [waja/docker-php86-fpm](https://github.com/waja/docker-php86-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.6-fpm-alpine (today)
+- [waja/KochenMitKI](https://github.com/waja/KochenMitKI) - (Reste-)Kochen mit KI (today)
+- [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) - Openwrt Ansible (today)
 - [waja/gitmops](https://github.com/waja/gitmops) - gitmops – your stacks, swept into shape (2 days ago)
-- [waja/docker-php82-fpm](https://github.com/waja/docker-php82-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.2-fpm-alpine (2 days ago)
+- [waja/docker-php83-fpm](https://github.com/waja/docker-php83-fpm) - Container image derived from https://hub.docker.com/_/php tag 8.3-fpm-alpine (2 days ago)
 
 ### 🌱 My latest projects
 
@@ -35,11 +35,11 @@ In 2024/2025 I had a sabbatical and [traveled](https://pixelfed.social/roadtrip)
 
 ### 🔨 My recent Pull Requests
 
+- [Rezepte vom Weihnachtsessen aufnehmen](https://github.com/waja/KochenMitKI/pull/79) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (today)
 - [chore: Update Imagick to 3.8.2](https://github.com/waja/docker-php86-fpm/pull/20) on [waja/docker-php86-fpm](https://github.com/waja/docker-php86-fpm) (1 day ago)
 - [feat: publish the recipes as a website on GitHub Pages](https://github.com/waja/KochenMitKI/pull/78) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (2 days ago)
 - [feat(release): support manual PDF builds and leave out drafts](https://github.com/waja/KochenMitKI/pull/76) on [waja/KochenMitKI](https://github.com/waja/KochenMitKI) (2 days ago)
 - [fix(router_packages): retry installation after aborted downloads](https://github.com/waja/ansible-openwrt/pull/251) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (2 days ago)
-- [test(molecule): check rejected role input the same way everywhere](https://github.com/waja/ansible-openwrt/pull/248) on [waja/ansible-openwrt](https://github.com/waja/ansible-openwrt) (2 days ago)
 
 ### 📓 Gists I wrote
 
